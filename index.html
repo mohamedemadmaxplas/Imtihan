@@ -59,7 +59,7 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
     <meta name="referrer" content="no-referrer-when-downgrade">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234f46e5'/><path d='M28 72l6-20 32-32 14 14-32 32z' fill='white'/></svg>">
     
     <style>
         * {
@@ -782,7 +782,7 @@ body.exam-mode {
     backdrop-filter: blur(10px);
 }
 
-/* ✅ إصلاح عرض الخيارات في الامتحان - RTL */
+/* إصلاح عرض الخيارات في الامتحان - RTL */
 #studentExamContent .question-option {
     display: flex !important;
     align-items: center !important;
@@ -812,7 +812,7 @@ body.exam-mode {
     font-size: 16px;
 }
 
-/* ✅ تنسيق بطاقات الأسئلة */
+/* تنسيق بطاقات الأسئلة */
 #studentExamContent .question-card {
     background: white;
     border-radius: 16px;
@@ -835,7 +835,7 @@ body.exam-mode {
     font-weight: normal;
 }
 
-/* ✅ تنسيق زر بدء الامتحان */
+/* تنسيق زر بدء الامتحان */
 #studentExamContent .start-exam-btn {
     background: linear-gradient(135deg, #6366f1, #8b5cf6);
     color: white;
@@ -853,7 +853,7 @@ body.exam-mode {
     box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.4);
 }
 
-/* ✅ تنسيق حقول الإدخال */
+/* تنسيق حقول الإدخال */
 #studentExamContent .exam-input {
     width: 100%;
     max-width: 400px;
@@ -871,7 +871,7 @@ body.exam-mode {
     box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
 }
 
-/* ✅ تنسيق العداد */
+/* تنسيق العداد */
 #studentExamContent .timer-box {
     background: #f1f5f9;
     padding: 10px 20px;
@@ -891,7 +891,7 @@ body.exam-mode {
     color: #6366f1;
 }
 
-/* ✅ تنسيق زر إرسال الإجابات */
+/* تنسيق زر إرسال الإجابات */
 #studentExamContent .submit-btn {
     background: linear-gradient(135deg, #22c55e, #16a34a);
     color: white;
@@ -910,7 +910,7 @@ body.exam-mode {
     box-shadow: 0 10px 25px -5px rgba(34, 197, 94, 0.4);
 }
 
-/* ✅ تنسيق صفحة بدء الامتحان */
+/* تنسيق صفحة بدء الامتحان */
 #studentExamContent .exam-start-screen {
     text-align: center;
     padding: 40px 20px;
@@ -1162,14 +1162,14 @@ body.exam-mode {
     box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.4);
 }
 
-/* ✅ تنسيق حاوية الامتحان */
+/* تنسيق حاوية الامتحان */
 #studentExamContainer .bg-white {
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 20px 60px rgba(0,0,0,0.15);
 }
 
-/* ✅ Responsive */
+/* Responsive */
 @media (max-width: 640px) {
     .exam-fixed-header {
         flex-direction: column;
@@ -1272,7 +1272,7 @@ body.exam-mode {
     color: #22c55e;
 }
 
-/* ✅ Responsive للفوتر */
+/* Responsive للفوتر */
 @media (max-width: 640px) {
     .exam-fixed-footer {
         flex-direction: column;
@@ -1295,7 +1295,7 @@ body.exam-mode {
     }
 }
 
-/* ✅ التأكد من ظهور الفوتر داخل حاوية الامتحان */
+/* التأكد من ظهور الفوتر داخل حاوية الامتحان */
 #studentExamContainer .bg-white {
     border-radius: 16px;
     overflow: hidden;
@@ -1350,7 +1350,7 @@ body.exam-mode {
     box-shadow: 0 0 20px rgba(99, 102, 241, 0.2);
 }
 
-/* ✅ Responsive للفوتر */
+/* Responsive للفوتر */
 @media (max-width: 768px) {
     .footer > div > div:first-child {
         flex-direction: column !important;
@@ -1522,7 +1522,7 @@ body {
     color: #6366f1;
 }
 
-/* ✅ Responsive للفوتر */
+/* Responsive للفوتر */
 @media (max-width: 768px) {
     .footer .footer-top {
         flex-direction: column !important;
@@ -1770,7 +1770,7 @@ body {
     background: #fecaca;
 }
 
-/* ✅ Responsive */
+/* Responsive */
 @media (max-width: 768px) {
     .stat-card-modern {
         padding: 16px 18px;
@@ -1933,7 +1933,7 @@ body {
     padding: 0 !important;
 }
 
-/* ✅ كل بطاقة تأخذ نصف العرض بالضبط */
+/* كل بطاقة تأخذ نصف العرض بالضبط */
 #plansList .grid > div {
     transition: all 0.3s ease;
     height: 100%;
@@ -1980,7 +1980,7 @@ body {
     50% { transform: scale(1.1); }
 }
 
-/* ✅ عرض الكمبيوتر - 2×2 (نصف عرض لكل بطاقة) */
+/* عرض الكمبيوتر - 2×2 (نصف عرض لكل بطاقة) */
 @media (min-width: 641px) {
     #plansList .grid {
         grid-template-columns: repeat(2, 1fr) !important;
@@ -2014,7 +2014,7 @@ body {
     }
 }
 
-/* ✅ على الجوال - بطاقة واحدة */
+/* على الجوال - بطاقة واحدة */
 @media (max-width: 640px) {
     #plansList .grid {
         grid-template-columns: 1fr !important;
@@ -2026,7 +2026,7 @@ body {
     }
 }
 
-/* ✅ على الشاشات الكبيرة جداً - 3 بطاقات */
+/* على الشاشات الكبيرة جداً - 3 بطاقات */
 @media (min-width: 1400px) {
     #plansList .grid {
         grid-template-columns: repeat(3, 1fr) !important;
@@ -2435,10 +2435,6 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
             <span>الرئيسية</span>
         </button>
         
-        <button onclick="navigateTo('createExam')" class="w-full text-right p-3 rounded-xl hover:bg-indigo-50 flex items-center gap-3">
-            <i class="fas fa-plus-circle text-indigo-600 w-6"></i>
-            <span>إنشاء امتحان</span>
-        </button>
         
         <button onclick="navigateTo('examsList')" class="w-full text-right p-3 rounded-xl hover:bg-indigo-50 flex items-center gap-3">
             <i class="fas fa-list text-indigo-600 w-6"></i>
@@ -2455,6 +2451,11 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
             <span>التحليلات</span>
         </button>
         
+<button onclick="navigateTo('apis')" class="w-full text-right p-3 rounded-xl hover:bg-indigo-50 flex items-center gap-3">
+            <i class="fas fa-plug text-indigo-600 w-6"></i>
+            <span>APIs</span>
+        </button>
+        
         <button onclick="navigateTo('account')" class="w-full text-right p-3 rounded-xl hover:bg-indigo-50 flex items-center gap-3">
             <i class="fas fa-user-circle text-indigo-600 w-6"></i>
             <span>حسابي</span>
@@ -2462,7 +2463,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
         
         <button onclick="navigateTo('upgrade')" class="w-full text-right p-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white flex items-center gap-3">
             <i class="fas fa-gem w-6"></i>
-            <span>🚀 رقي حسابك</span>
+            <span><i class="fas fa-rocket"></i> رقي حسابك</span>
         </button>
         
         <hr class="my-3">
@@ -2526,7 +2527,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
 
 <div class="search-overlay" id="searchOverlay">
     <div class="search-wrapper">
-        <input type="text" id="searchInput" placeholder="🔍 بحث عن امتحان... أو اكتب " autocomplete="off">
+        <input type="text" id="searchInput" placeholder="بحث عن امتحان... أو اكتب " autocomplete="off">
         <div class="search-results" id="searchResults"></div>
     </div>
 </div>
@@ -2542,7 +2543,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
 <div id="homePage" class="page">
     
     <div class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl shadow-xl p-6 mb-8 text-center text-white">
-        <h1 class="text-3xl font-bold">📚 Imtihan</h1>
+        <h1 class="text-3xl font-bold"><i class="fas fa-book"></i> Imtihan</h1>
         <p class="mt-2">منصة الامتحانات الإلكترونية - أنشئ امتحانك وشاركه مع طلابك</p>
     </div>
     
@@ -2607,7 +2608,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
         
     </div>
     
-    <h2 class="text-xl font-bold mb-4">📖 أحدث الامتحانات</h2>
+    <h2 class="text-xl font-bold mb-4"><i class="fas fa-book-open"></i> أحدث الامتحانات</h2>
     <div id="recentExamsList" class="space-y-3"></div>
     
 </div>
@@ -2617,7 +2618,8 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
     <div id="createExamPage" class="page hidden-page">
         
         <div class="bg-white rounded-2xl shadow-xl p-6">
-            <h2 class="text-2xl font-bold mb-6">✏️ إنشاء امتحان جديد</h2>
+            <button type="button" onclick="navigateTo('examsList')" class="text-indigo-600 hover:underline mb-3"><i class="fas fa-arrow-right ml-1"></i> رجوع للامتحانات</button>
+            <h2 class="text-2xl font-bold mb-6"><i class="fas fa-pen"></i> إنشاء امتحان جديد</h2>
             
             <div id="examLimitWarning" class="bg-amber-50 border border-amber-200 rounded-xl p-3 mb-4 hidden">
                 <p id="limitMsg" class="text-amber-700"></p>
@@ -2625,7 +2627,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
             
             <form id="examForm">
                 <div class="mb-4">
-    <label class="block text-gray-700 font-semibold mb-2">👨‍🏫 اسم المدرس</label>
+    <label class="block text-gray-700 font-semibold mb-2"><i class="fas fa-chalkboard-user"></i> اسم المدرس</label>
     <input type="text" id="examTeacher" placeholder="مثال: أحمد محمد" class="w-full p-3 border rounded-lg" required>
     <p class="text-xs text-gray-500 mt-1">سيظهر هذا الاسم للطلاب عند بدء الامتحان</p>
 </div>
@@ -2645,7 +2647,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
                     <input type="number" id="examDuration" placeholder="المدة" class="w-full p-3 border rounded-lg" value="30">
                 </div>
                 <div class="mb-4">
-                    <label class="block text-gray-700 font-semibold mb-2">🎯 درجة الامتحان (مجموع درجات الأسئلة)</label>
+                    <label class="block text-gray-700 font-semibold mb-2"><i class="fas fa-bullseye"></i> درجة الامتحان (مجموع درجات الأسئلة)</label>
                     <input type="number" id="examTotalScore" value="0" readonly class="w-full p-3 border rounded-lg bg-gray-100 font-bold text-indigo-700" style="cursor:default">
                     <p class="text-xs text-gray-500 mt-1">بتتجمع تلقائياً من درجات الأسئلة وبتتغير لما تضيف سؤال أو تعدّل درجته.</p>
                 </div>
@@ -2655,11 +2657,11 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
     <div class="flex gap-4">
         <label class="flex items-center gap-2 cursor-pointer">
             <input type="radio" name="showResult" value="true" checked class="w-4 h-4 text-indigo-600">
-            <span>✅ نعم، اعرض النتيجة للطالب</span>
+            <span><i class="fas fa-circle-check"></i> نعم، اعرض النتيجة للطالب</span>
         </label>
         <label class="flex items-center gap-2 cursor-pointer">
             <input type="radio" name="showResult" value="false" class="w-4 h-4 text-gray-600">
-            <span>❌ لا، أخفي النتيجة (يظهر رسالة فقط)</span>
+            <span><i class="fas fa-circle-xmark"></i> لا، أخفي النتيجة (يظهر رسالة فقط)</span>
         </label>
     </div>
     <p class="text-xs text-gray-500 mt-2">
@@ -2686,7 +2688,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
                 </div>
                 
                 <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-lg font-bold hover:bg-indigo-700 transition">
-                    💾 حفظ وإنشاء رابط الامتحان
+                    <i class="fas fa-floppy-disk"></i> حفظ وإنشاء رابط الامتحان
                 </button>
                 
             </form>
@@ -2699,10 +2701,53 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
     <div id="examsListPage" class="page hidden-page">
         
         <div class="bg-white rounded-2xl shadow-xl p-6">
-            <h2 class="text-2xl font-bold mb-6">📋 جميع الامتحانات</h2>
+            <div class="flex justify-between items-center flex-wrap gap-3 mb-6">
+                <h2 class="text-2xl font-bold"><i class="fas fa-clipboard-list"></i> جميع الامتحانات</h2>
+                <button type="button" onclick="navigateTo('createExam')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-plus ml-1"></i> إنشاء امتحان</button>
+            </div>
             <div id="allExamsList" class="space-y-3"></div>
         </div>
         
+    </div>
+
+    <!-- ==================== صفحة APIs ==================== -->
+
+    <div id="apisPage" class="page hidden-page">
+        <div class="bg-white rounded-2xl shadow-xl p-6">
+            <div class="flex justify-between items-center flex-wrap gap-3 mb-2">
+                <h2 class="text-2xl font-bold"><i class="fas fa-plug text-indigo-600"></i> APIs</h2>
+                <button type="button" onclick="openNewApi()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-plus ml-1"></i> Create API</button>
+            </div>
+            <p class="text-gray-500 mb-4">اربط مشروعك التاني بالموقع، ونتائج الطلاب تتنقل له لوحدها من غير تصدير ولا استيراد.</p>
+            <div id="apisList" class="space-y-3"></div>
+        </div>
+    </div>
+
+    <!-- ==================== صفحة إنشاء API ==================== -->
+
+    <div id="newApiPage" class="page hidden-page">
+        <div class="bg-white rounded-2xl shadow-xl p-6">
+            <button type="button" onclick="navigateTo('apis')" class="text-indigo-600 hover:underline mb-3"><i class="fas fa-arrow-right ml-1"></i> رجوع للـ APIs</button>
+
+            <div id="apiStepName">
+                <h2 class="text-2xl font-bold mb-4">إنشاء API</h2>
+                <label class="block text-gray-700 font-semibold mb-2" for="apiProjectName">اسم المشروع</label>
+                <input type="text" id="apiProjectName" maxlength="60" class="w-full p-3 border rounded-xl mb-4" placeholder="مثال: The Best Academy">
+                <button type="button" id="apiNextBtn" onclick="createApi()" class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition disabled:opacity-50">التالي <i class="fas fa-arrow-left mr-1"></i></button>
+            </div>
+
+            <div id="apiStepCode" class="hidden">
+                <h2 class="text-2xl font-bold mb-2">كود الربط: <span id="apiCodeName"></span></h2>
+                <ol class="list-decimal pr-6 text-gray-700 mb-4 space-y-1">
+                    <li>انسخ الكود اللي تحت.</li>
+                    <li>افتح ملف <b dir="ltr">index.html</b> بتاع المشروع التاني.</li>
+                    <li>الصقه قبل آخر <b dir="ltr">&lt;/body&gt;</b> في الملف، وارفع المشروع.</li>
+                </ol>
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 mb-4 text-amber-800 text-sm"><i class="fas fa-triangle-exclamation ml-1"></i> الكود فيه مفتاح سري. أي حد يشوفه يقدر يقرا أسماء الطلاب ودرجاتهم، ولو اتسرب احذف الـ API واعمل واحد جديد.</div>
+                <button type="button" onclick="copyApiCode()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition mb-2"><i class="fas fa-copy ml-1"></i> نسخ الكود</button>
+                <pre dir="ltr" class="text-left text-xs rounded-xl p-4 overflow-auto" style="background:#0f172a;color:#e2e8f0;max-height:420px;user-select:text"><code id="apiCode"></code></pre>
+            </div>
+        </div>
     </div>
 
     <!-- ==================== صفحة بنك الأسئلة ==================== -->
@@ -2710,7 +2755,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
     <div id="questionBankPage" class="page hidden-page">
         
         <div class="bg-white rounded-2xl shadow-xl p-6">
-            <h2 class="text-2xl font-bold mb-6">📚 بنك الأسئلة</h2>
+            <h2 class="text-2xl font-bold mb-6"><i class="fas fa-book"></i> بنك الأسئلة</h2>
             <button onclick="openQuestionModal()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg mb-4 hover:bg-indigo-700 transition">
                 + إضافة سؤال
             </button>
@@ -2724,7 +2769,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
     <div id="analyticsPage" class="page hidden-page">
         
         <div class="bg-white rounded-2xl shadow-xl p-6">
-            <h2 class="text-2xl font-bold mb-6">📊 التحليلات</h2>
+            <h2 class="text-2xl font-bold mb-6"><i class="fas fa-chart-column"></i> التحليلات</h2>
             <canvas id="statsChart" height="200"></canvas>
             
             <div class="grid grid-cols-2 gap-4 mt-6">
@@ -2761,7 +2806,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
         
         <!-- رأس الصفحة -->
         <div class="bg-gradient-to-r from-amber-500 to-orange-500 rounded-2xl shadow-xl p-4 mb-3 text-center text-white" style="border-radius:0 !important; margin:0 !important; width:100%;">
-            <h2 class="text-2xl font-bold">🚀 باقات الترقية</h2>
+            <h2 class="text-2xl font-bold"><i class="fas fa-rocket"></i> باقات الترقية</h2>
             <p class="text-sm opacity-90">اختر الباقة المناسبة لك وارتقِ بتجربتك</p>
         </div>
         
@@ -2778,13 +2823,13 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
     <div id="adminPage" class="page hidden-page">
         
         <div class="bg-white rounded-2xl shadow-xl p-6">
-            <h2 class="text-2xl font-bold mb-6">👑 لوحة التحكم - Admin</h2>
+            <h2 class="text-2xl font-bold mb-6"><i class="fas fa-crown"></i> لوحة التحكم - Admin</h2>
             
             <div class="flex gap-2 mb-4 flex-wrap">
-                <button onclick="showAdminTab('users')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">👥 المستخدمين</button>
-                <button onclick="showAdminTab('plans')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">📦 الباقات</button>
-                <button onclick="showAdminTab('reports')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">📊 التقارير</button>
-                <button onclick="showAdminTab('subscriptions')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">📅 اشتراكات العملاء</button>
+                <button onclick="showAdminTab('users')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-users"></i> المستخدمين</button>
+                <button onclick="showAdminTab('plans')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-box"></i> الباقات</button>
+                <button onclick="showAdminTab('reports')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-chart-column"></i> التقارير</button>
+                <button onclick="showAdminTab('subscriptions')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-calendar-days"></i> اشتراكات العملاء</button>
             </div>
             
             <div id="adminUsersTab"><div id="usersTable"></div></div>
@@ -2921,7 +2966,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
         <input type="text" id="regName" placeholder="الاسم الكامل" class="w-full p-2 border rounded mb-3">
         <input type="tel" id="regPhone" placeholder="رقم الهاتف" class="w-full p-2 border rounded mb-3">
         <input type="text" id="regUsername" placeholder="اسم المستخدم" class="w-full p-2 border rounded mb-3">
-        <div id="usernameError" class="text-red-500 text-sm hidden mb-2">⚠️ اسم المستخدم موجود بالفعل</div>
+        <div id="usernameError" class="text-red-500 text-sm hidden mb-2"><i class="fas fa-triangle-exclamation"></i> اسم المستخدم موجود بالفعل</div>
         <input type="password" id="regPassword" placeholder="كلمة المرور" class="w-full p-2 border rounded mb-3">
         <input type="password" id="regConfirm" placeholder="تأكيد كلمة المرور" class="w-full p-2 border rounded mb-3">
         <button onclick="registerTecno()" class="bg-indigo-600 text-white w-full py-2 rounded mb-2 hover:bg-indigo-700">إنشاء حساب</button>
@@ -2979,7 +3024,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
         
         <div class="bg-gray-100 p-3 rounded-lg mb-3">
             <div class="flex justify-between items-center">
-                <span class="font-bold">💰 السعر بعد الخصم:</span>
+                <span class="font-bold"><i class="fas fa-coins"></i> السعر بعد الخصم:</span>
                 <span id="addFinalPrice" class="text-2xl font-bold text-green-600">0 ج</span>
             </div>
             <div class="text-xs text-gray-500 mt-1">سيتم حفظ هذا السعر في الباقة</div>
@@ -3016,7 +3061,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
 <div id="adminPasswordPopup" class="popup">
     <div class="popup-content">
         <i class="fas fa-shield-alt text-4xl text-indigo-600 mb-3"></i>
-        <h3 class="text-xl font-bold mb-4">🔐 الدخول إلى لوحة التحكم</h3>
+        <h3 class="text-xl font-bold mb-4"><i class="fas fa-lock"></i> الدخول إلى لوحة التحكم</h3>
         <p class="text-gray-600 mb-4">الرجاء إدخال كلمة السر</p>
         <input type="password" id="adminPasswordInput" placeholder="كلمة السر" class="w-full p-3 border rounded-lg mb-4" autocomplete="off">
         <div class="flex gap-3">
@@ -3050,7 +3095,7 @@ body > .container{flex:1 0 auto;width:100%;padding-bottom:1.5rem}
         
         <div class="bg-gray-100 p-3 rounded-lg mb-3">
             <div class="flex justify-between items-center">
-                <span class="font-bold">💰 السعر بعد الخصم:</span>
+                <span class="font-bold"><i class="fas fa-coins"></i> السعر بعد الخصم:</span>
                 <span id="editFinalPrice" class="text-2xl font-bold text-green-600">0 ج</span>
             </div>
             <div class="text-xs text-gray-500 mt-1">سيتم حفظ هذا السعر في الباقة</div>
@@ -3113,81 +3158,90 @@ let completedExams = new Set();   // لتخزين الامتحانات التي 
   const defaultPlans = [
     {
         id: "free",
-        name: "📖 مجاني",
+        name: "مجاني",
         examsCount: 5,
         price: 0,
         features: [
-            "✅ 5 امتحانات شهرياً",
-            "✅ تصحيح تلقائي",
-            "✅ تقارير أساسية",
-            "✅ رابط امتحان غير محدود"
+            "5 امتحانات شهرياً",
+            "تصحيح تلقائي",
+            "تقارير أساسية",
+            "رابط امتحان غير محدود"
         ]
     },
     {
         id: "basic",
-        name: "🥉 أساسي",
+        name: "أساسي",
         examsCount: 30,
         price: 40,  // السعر بعد الخصم
         features: [
-            "✅ 30 امتحان شهرياً",
-            "✅ تصحيح تلقائي",
-            "✅ تقارير متقدمة",
-            "✅ تحليلات بسيطة",
-            "✅ دعم عبر الواتساب"
+            "30 امتحان شهرياً",
+            "تصحيح تلقائي",
+            "تقارير متقدمة",
+            "تحليلات بسيطة",
+            "دعم عبر الواتساب"
         ]
     },
     {
         id: "pro",
-        name: "🥈 Pro",
+        name: "Pro",
         examsCount: 80,
         price: 70,  // السعر بعد الخصم
         features: [
-            "✅ امتحانات غير محدودة",
-            "✅ تصحيح تلقائي متقدم",
-            "✅ تقارير وتحليلات كاملة",
-            "✅ بنك أسئلة غير محدود",
-            "✅ إدارة عدة معلمين",
-            "✅ دعم أولوية 24/7"
+            "امتحانات غير محدودة",
+            "تصحيح تلقائي متقدم",
+            "تقارير وتحليلات كاملة",
+            "بنك أسئلة غير محدود",
+            "إدارة عدة معلمين",
+            "دعم أولوية 24/7"
         ]
     },
     {
         id: "ultimate",
-        name: "🥇 Ultimate",
+        name: "Ultimate",
         examsCount: 160,
         price: 150,  // السعر بعد الخصم
         features: [
-            "✅ امتحانات غير محدودة",
-            "✅ جميع المميزات السابقة",
-            "✅ تقارير احترافية PDF",
-            "✅ استيراد/تصدير الأسئلة",
-            "✅ إدارة 10 معلمين",
-            "✅ دعم VIP 24/7",
-            "✅ تدريب مخصص للمعلمين"
+            "امتحانات غير محدودة",
+            "جميع المميزات السابقة",
+            "تقارير احترافية PDF",
+            "استيراد/تصدير الأسئلة",
+            "إدارة 10 معلمين",
+            "دعم VIP 24/7",
+            "تدريب مخصص للمعلمين"
         ]
     },
     {
         id: "school",
-        name: "🏫 مدرسة كاملة",
+        name: "مدرسة كاملة",
         examsCount: 600,
         price: 250,  // السعر بعد الخصم
         features: [
-            "✅ امتحانات غير محدودة لكل المعلمين",
-            "✅ جميع مميزات Ultimate",
-            "✅ إدارة 50+ معلم",
-            "✅ 500+ طالب",
-            "✅ لوحة تحكم خاصة بالمدرسة",
-            "✅ تقارير متقدمة لكل الفصول",
-            "✅ دعم مخصص للمدرسة",
-            "✅ تدريب مجاني للمعلمين"
+            "امتحانات غير محدودة لكل المعلمين",
+            "جميع مميزات Ultimate",
+            "إدارة 50+ معلم",
+            "500+ طالب",
+            "لوحة تحكم خاصة بالمدرسة",
+            "تقارير متقدمة لكل الفصول",
+            "دعم مخصص للمدرسة",
+            "تدريب مجاني للمعلمين"
         ]
     }
 ];
     
     // ==================== دوال مساعدة ====================
     
+    const __EMOJI = /(?:[\u{1F000}-\u{1FAFF}\u2600-\u27BF\u2B00-\u2BFF\u23E9-\u23FF\u2139]\uFE0F?(?:\u200D)?)+/gu;
+    const __TOAST_ICONS = {'✅':'circle-check','❌':'circle-xmark','⚠':'triangle-exclamation','🔒':'lock','⏳':'hourglass-half','🔄':'rotate','📊':'chart-column','📅':'calendar-days','📤':'share-from-square','➕':'plus','➖':'minus','⏸':'pause'};
+    function stripEmoji(t) { return String(t == null ? '' : t).replace(__EMOJI, '').trim(); }
+
     function showToast(msg) {
         const toast = document.getElementById('toast');
-        toast.textContent = msg;
+        const text = String(msg == null ? '' : msg);
+        const lead = (text.match(__EMOJI) || [''])[0][0];
+        const icon = document.createElement('i');
+        icon.className = 'fas fa-' + (__TOAST_ICONS[lead] || 'circle-info');
+        icon.style.marginInlineEnd = '8px';
+        toast.replaceChildren(icon, document.createTextNode(stripEmoji(text)));
         toast.classList.add('show');
         setTimeout(() => toast.classList.remove('show'), 3000);
     }
@@ -3276,6 +3330,8 @@ async function getUserProfile(uid) {
         if (pageName === 'analytics') refreshAnalytics();
         if (pageName === 'account') refreshAccountPage();
         if (pageName === 'upgrade') refreshPlansPage();
+        if (pageName === 'apis') refreshApis();
+        if (pageName === 'newApi') resetNewApi();
         if (pageName === 'createExam') {
             if (document.getElementById('questionsContainer').children.length === 0) addQuestion();
             refreshExamLimit();
@@ -3289,7 +3345,7 @@ async function getUserProfile(uid) {
         document.getElementById('totalStudents').innerText = '0';
         document.getElementById('completedExams').innerText = '0';
         const container = document.getElementById('recentExamsList');
-        container.innerHTML = '<div class="text-center p-6 bg-white rounded-xl shadow">🔒 الرجاء تسجيل الدخول لعرض امتحاناتك</div>';
+        container.innerHTML = '<div class="text-center p-6 bg-white rounded-xl shadow"><i class="fas fa-lock"></i> الرجاء تسجيل الدخول لعرض امتحاناتك</div>';
         return;
     }
     
@@ -3315,7 +3371,7 @@ async function getUserProfile(uid) {
                 <p class="text-gray-500">لا توجد امتحانات. قم بإنشاء امتحان جديد</p>
                 ${userExams.length === 0 ? `
                     <button onclick="navigateTo('createExam')" class="mt-3 bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
-                        ✏️ إنشاء امتحان
+                        <i class="fas fa-pen"></i> إنشاء امتحان
                     </button>
                 ` : ''}
             </div>
@@ -3349,7 +3405,7 @@ function refreshExamsList() {
     
     // إذا لم يكن هناك مستخدم مسجل الدخول، لا تظهر أي امتحانات
     if (!currentUser) {
-        container.innerHTML = '<div class="text-center p-6 bg-white rounded-xl shadow">🔒 الرجاء تسجيل الدخول لعرض امتحاناتك</div>';
+        container.innerHTML = '<div class="text-center p-6 bg-white rounded-xl shadow"><i class="fas fa-lock"></i> الرجاء تسجيل الدخول لعرض امتحاناتك</div>';
         return;
     }
     
@@ -3367,7 +3423,7 @@ function refreshExamsList() {
                 <div>
                     <h3 class="font-bold">${exam.title}</h3>
                     <p class="text-sm text-gray-500">
-                        <span class="class-badge">📚 ${exam.className || 'بدون صف'}</span>
+                        <span class="class-badge"><i class="fas fa-book"></i> ${exam.className || 'بدون صف'}</span>
                         ${exam.questions?.length || 0} سؤال | ${exam.duration || 30} دقيقة
                     </p>
                     <div class="link-box mt-2">
@@ -3492,7 +3548,7 @@ async function refreshAccountPage() {
             progressText = 'جيد';
         }
         
-        // ✅ جلب صورة المستخدم من حساب Google
+        // جلب صورة المستخدم من حساب Google
         const userPhoto = currentUser.photoURL || null;
         const userInitial = currentUser.name?.charAt(0).toUpperCase() || 'U';
         
@@ -3621,7 +3677,7 @@ async function refreshAccountPage() {
                                 <p class="text-indigo-200 text-sm md:text-base">${currentUser.email || ''}</p>
                                 <div class="mt-3 flex flex-wrap items-center justify-center md:justify-start gap-2">
                                     <span class="bg-white/20 backdrop-blur-sm px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2 animate-float">
-                                        🎯 ${plan?.name || 'مجاني'}
+                                        <i class="fas fa-bullseye"></i> ${plan?.name || 'مجاني'}
                                     </span>
                                     ${currentUser.photoURL ? `
                                         <span class="bg-green-400/30 backdrop-blur-sm px-3 py-1 rounded-full text-xs flex items-center gap-1">
@@ -3638,7 +3694,7 @@ async function refreshAccountPage() {
                             <!-- شارة المستوى -->
                             <div class="flex-shrink-0">
                                 <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-3 text-center min-w-[90px]">
-                                    <div class="text-3xl animate-float">${usagePercent >= 80 ? '🏆' : usagePercent >= 50 ? '⭐' : '🌟'}</div>
+                                    <div class="text-3xl animate-float">${usagePercent >= 80 ? '<i class="fas fa-trophy"></i>' : usagePercent >= 50 ? '<i class="fas fa-star"></i>' : '<i class="fas fa-star"></i>'}</div>
                                     <div class="text-xs text-white/80">${usagePercent >= 80 ? 'متقدم' : usagePercent >= 50 ? 'نشط' : 'مبتدئ'}</div>
                                 </div>
                             </div>
@@ -3650,7 +3706,7 @@ async function refreshAccountPage() {
                 <div class="stat-grid grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
                     <!-- الامتحانات المتبقية -->
                     <div class="stat-box bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-5 text-center shadow-md hover:shadow-xl transition-all border-2 border-blue-200/50">
-                        <div class="text-4xl mb-2 animate-float">📊</div>
+                        <div class="text-4xl mb-2 animate-float"><i class="fas fa-chart-column"></i></div>
                         <p class="text-xs text-blue-600 font-semibold uppercase tracking-wider">الامتحانات المتبقية</p>
                         <p class="text-4xl font-bold text-blue-700 number-animate">${remaining}</p>
                         <p class="text-sm text-blue-500">من ${maxExams}</p>
@@ -3658,7 +3714,7 @@ async function refreshAccountPage() {
                     
                     <!-- الامتحانات المستخدمة -->
                     <div class="stat-box bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-5 text-center shadow-md hover:shadow-xl transition-all border-2 border-green-200/50">
-                        <div class="text-4xl mb-2 animate-float">✅</div>
+                        <div class="text-4xl mb-2 animate-float"><i class="fas fa-circle-check"></i></div>
                         <p class="text-xs text-green-600 font-semibold uppercase tracking-wider">الامتحانات المستخدمة</p>
                         <p class="text-4xl font-bold text-green-700 number-animate">${usedExams}</p>
                         <p class="text-sm text-green-500">من ${maxExams}</p>
@@ -3666,17 +3722,17 @@ async function refreshAccountPage() {
                     
                     <!-- تاريخ التجديد -->
                     <div class="stat-box bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-5 text-center shadow-md hover:shadow-xl transition-all border-2 border-purple-200/50">
-                        <div class="text-4xl mb-2 animate-float">📅</div>
+                        <div class="text-4xl mb-2 animate-float"><i class="fas fa-calendar-days"></i></div>
                         <p class="text-xs text-purple-600 font-semibold uppercase tracking-wider">تاريخ التجديد</p>
                         <p class="text-lg font-bold text-purple-700">${formattedExpiry}</p>
-                        <p class="text-sm text-purple-500">${sub.planId === 'free' ? '🔄 تجديد تلقائي' : '📆 شهرياً'}</p>
+                        <p class="text-sm text-purple-500">${sub.planId === 'free' ? '<i class="fas fa-rotate"></i> تجديد تلقائي' : '<i class="fas fa-calendar"></i> شهرياً'}</p>
                     </div>
                 </div>
                 
                 <!-- شريط التقدم المحسن -->
                 <div class="mb-6 glass-effect rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all border border-white/20">
                     <div class="flex justify-between items-center mb-3">
-                        <span class="text-sm font-semibold text-gray-700">📈 نسبة استخدام الامتحانات</span>
+                        <span class="text-sm font-semibold text-gray-700"><i class="fas fa-chart-line"></i> نسبة استخدام الامتحانات</span>
                         <div class="flex items-center gap-3">
                             <span class="text-2xl font-bold ${usagePercent > 80 ? 'text-red-600' : usagePercent > 50 ? 'text-amber-600' : 'text-green-600'}">
                                 ${Math.round(usagePercent)}%
@@ -3703,7 +3759,7 @@ async function refreshAccountPage() {
                         class="upgrade-btn text-white py-4 rounded-2xl font-bold flex items-center justify-center gap-3 shadow-xl text-base md:text-lg relative overflow-hidden group">
                         <span class="absolute inset-0 bg-white/10 transform -skew-x-12 group-hover:translate-x-full transition-transform duration-700"></span>
                         <i class="fas fa-rocket text-2xl group-hover:rotate-12 transition-transform"></i>
-                        <span>🚀 ترقية حسابك</span>
+                        <span><i class="fas fa-rocket"></i> ترقية حسابك</span>
                         <span class="bg-white/20 px-2 py-0.5 rounded text-xs animate-pulse">عرض خاص</span>
                     </button>
                     
@@ -3712,7 +3768,7 @@ async function refreshAccountPage() {
                         class="logout-btn text-white py-4 rounded-2xl font-bold flex items-center justify-center gap-3 shadow-xl text-base md:text-lg relative overflow-hidden group">
                         <span class="absolute inset-0 bg-white/10 transform -skew-x-12 group-hover:translate-x-full transition-transform duration-700"></span>
                         <i class="fas fa-sign-out-alt text-2xl group-hover:rotate-12 transition-transform"></i>
-                        <span>🚪 تسجيل خروج</span>
+                        <span><i class="fas fa-right-from-bracket"></i> تسجيل خروج</span>
                     </button>
                 </div>
                 
@@ -3720,11 +3776,11 @@ async function refreshAccountPage() {
                 <div class="mt-6 glass-effect rounded-2xl p-4 border border-white/20">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-gray-600">
                         <div class="flex items-center gap-2">
-                            <span class="text-gray-400">🆔 معرف المستخدم:</span>
+                            <span class="text-gray-400"><i class="fas fa-id-card"></i> معرف المستخدم:</span>
                             <span class="text-gray-700 font-mono bg-white/50 px-2 py-1 rounded">${currentUser.uid?.substring(0, 20) || 'غير متاح'}...</span>
                         </div>
                         <div class="flex items-center gap-2 md:justify-end">
-                            <span class="text-gray-400">📅 تاريخ الإنشاء:</span>
+                            <span class="text-gray-400"><i class="fas fa-calendar-days"></i> تاريخ الإنشاء:</span>
                             <span class="text-gray-700 font-medium">${new Date(currentUser.createdAt || Date.now()).toLocaleDateString('ar-EG', {
                                 year: 'numeric',
                                 month: 'long',
@@ -3774,7 +3830,7 @@ async function refreshAccountPage() {
                 <a href="https://mohamedemadmaxplas.github.io/NABD_/" target="_blank" 
                    class="w-full bg-gradient-to-r from-emerald-500 to-green-600 text-white py-3 rounded-xl font-bold hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-3 block text-center">
                     <i class="fas fa-coins text-xl"></i>
-                    <span>🏢 تسجيل الدخول بـ تكنو شرك</span>
+                    <span><i class="fas fa-building"></i> تسجيل الدخول بـ تكنو شرك</span>
                 </a>
             
             </div>
@@ -3883,7 +3939,7 @@ async function refreshPlansPage() {
     if (!currentUser) {
         container.innerHTML = `
             <div class="text-center p-6 bg-white rounded-xl shadow">
-                <p class="text-gray-500">🔒 الرجاء تسجيل الدخول لعرض الباقات</p>
+                <p class="text-gray-500"><i class="fas fa-lock"></i> الرجاء تسجيل الدخول لعرض الباقات</p>
                 <button onclick="navigateTo('account')" class="mt-3 bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
                     تسجيل الدخول
                 </button>
@@ -3905,7 +3961,7 @@ async function refreshPlansPage() {
             container.innerHTML = `
                 <div class="text-center p-8 bg-gray-50 rounded-xl">
                     <i class="fas fa-gem text-4xl text-gray-300 mb-3"></i>
-                    <p class="text-gray-500 text-lg">📭 لا توجد باقات مدفوعة حالياً</p>
+                    <p class="text-gray-500 text-lg"><i class="fas fa-inbox"></i> لا توجد باقات مدفوعة حالياً</p>
                     <p class="text-sm text-gray-400">سيتم إضافة باقات قريباً</p>
                     <button onclick="navigateTo('home')" class="mt-4 bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
                         <i class="fas fa-home ml-2"></i> العودة للرئيسية
@@ -3931,11 +3987,11 @@ async function refreshPlansPage() {
         // ====== أيقونات الباقات حسب المستوى ======
         function getPlanIcon(planName, planId) {
             const name = (planName || '').toLowerCase();
-            if (name.includes('مدرسة') || name.includes('school') || planId === 'school') return '🏫';
-            if (name.includes('ultimate') || name.includes('التميت') || planId === 'ultimate') return '💎';
-            if (name.includes('pro') || name.includes('برو') || planId === 'pro') return '🥇';
-            if (name.includes('أساسي') || name.includes('basic') || planId === 'basic') return '🥈';
-            return '💎';
+            if (name.includes('مدرسة') || name.includes('school') || planId === 'school') return '<i class="fas fa-school"></i>';
+            if (name.includes('ultimate') || name.includes('التميت') || planId === 'ultimate') return '<i class="fas fa-gem"></i>';
+            if (name.includes('pro') || name.includes('برو') || planId === 'pro') return '<i class="fas fa-trophy"></i>';
+            if (name.includes('أساسي') || name.includes('basic') || planId === 'basic') return '<i class="fas fa-medal"></i>';
+            return '<i class="fas fa-gem"></i>';
         }
         
         // ====== ألوان الباقات ======
@@ -3978,7 +4034,7 @@ async function refreshPlansPage() {
             if (isCurrentPlan) {
                 currentBadge = `
                     <div class="absolute top-3 left-3 bg-green-500 text-white text-xs px-3 py-1 rounded-full font-bold z-10">
-                        ✓ نشط
+                        <i class="fas fa-check"></i> نشط
                     </div>
                 `;
             }
@@ -3990,7 +4046,7 @@ async function refreshPlansPage() {
                     actionButton = `
                         <button onclick="sendRenewalRequestFromUser()" 
                                 class="mt-3 w-full bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg transition font-bold text-sm hover:shadow-lg animate-pulse">
-                            <i class="fab fa-whatsapp ml-2"></i> 🔄 طلب تجديد
+                            <i class="fab fa-whatsapp ml-2"></i> <i class="fas fa-rotate"></i> طلب تجديد
                         </button>
                     `;
                 } else {
@@ -4004,10 +4060,10 @@ async function refreshPlansPage() {
                             <i class="fas fa-check-circle ml-2"></i> باقتك الحالية
                         </div>
                         <p class="text-center text-xs text-gray-500 mt-1">
-                            📅 تنتهي في ${formattedExpiry}
+                            <i class="fas fa-calendar-days"></i> تنتهي في ${formattedExpiry}
                         </p>
                         <p class="text-center text-xs text-gray-500">
-                            📊 متبقي ${remaining} امتحان
+                            <i class="fas fa-chart-column"></i> متبقي ${remaining} امتحان
                         </p>
                         <button onclick="sendRenewalRequestFromUser()" 
                                 class="mt-2 w-full bg-amber-500 hover:bg-amber-600 text-white py-2 rounded-lg transition font-bold text-sm">
@@ -4041,7 +4097,7 @@ async function refreshPlansPage() {
                             <div class="text-3xl font-bold mt-1">${finalPrice} ج</div>
                             <span class="text-xs">/ شهرياً</span>
                         </div>
-                        <div class="text-xs mt-1 opacity-90">📊 ${plan.examsCount || 0} امتحان شهرياً</div>
+                        <div class="text-xs mt-1 opacity-90"><i class="fas fa-chart-column"></i> ${plan.examsCount || 0} امتحان شهرياً</div>
                     </div>
                     
                     <div class="p-4 flex-1 flex flex-col">
@@ -4081,7 +4137,7 @@ async function refreshPlansPage() {
             }) : 'غير محدد';
             
             const isFreePlan = currentPlanId === 'free';
-            const planIcon = isFreePlan ? '📖' : getPlanIcon(userPlan?.name, currentPlanId);
+            const planIcon = isFreePlan ? '<i class="fas fa-book-open"></i>' : getPlanIcon(userPlan?.name, currentPlanId);
             
             subscriptionInfo = `
                 <div class="col-span-1 sm:col-span-2 mt-4 p-4 ${isFreePlan ? 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-300' : 'bg-gradient-to-r from-indigo-50 to-purple-50 border-indigo-200'} rounded-2xl border-2 w-full" style="width:100%; max-width:100%;">
@@ -4093,7 +4149,7 @@ async function refreshPlansPage() {
                             </p>
                             <p class="text-sm text-gray-600 mt-1">
                                 <i class="fas fa-calendar-alt ml-1"></i>
-                                ${isFreePlan ? '🔄 تتجدد تلقائياً في' : '📅 تنتهي في'}: <span class="font-bold ${isFreePlan ? 'text-green-600' : 'text-indigo-600'}">${formattedExpiry}</span>
+                                ${isFreePlan ? '<i class="fas fa-rotate"></i> تتجدد تلقائياً في' : '<i class="fas fa-calendar-days"></i> تنتهي في'}: <span class="font-bold ${isFreePlan ? 'text-green-600' : 'text-indigo-600'}">${formattedExpiry}</span>
                             </p>
                             <p class="text-sm text-gray-600 mt-1">
                                 <i class="fas fa-coins ml-1"></i>
@@ -4284,31 +4340,31 @@ function sendRenewalRequestFromUser() {
             
             function getPlanIcon(planName, planId) {
                 const name = (planName || '').toLowerCase();
-                if (name.includes('مدرسة') || name.includes('school') || planId === 'school') return '🏫';
-                if (name.includes('ultimate') || name.includes('التميت') || planId === 'ultimate') return '💎';
-                if (name.includes('pro') || name.includes('برو') || planId === 'pro') return '🥇';
-                if (name.includes('أساسي') || name.includes('basic') || planId === 'basic') return '🥈';
-                return '💎';
+                if (name.includes('مدرسة') || name.includes('school') || planId === 'school') return '';
+                if (name.includes('ultimate') || name.includes('التميت') || planId === 'ultimate') return '';
+                if (name.includes('pro') || name.includes('برو') || planId === 'pro') return '';
+                if (name.includes('أساسي') || name.includes('basic') || planId === 'basic') return '';
+                return '';
             }
             
             const planIcon = getPlanIcon(plan?.name, sub.planId);
             
-            let message = `📋 *طلب تجديد اشتراك - Imtihan*\n\n`;
+            let message = `*طلب تجديد اشتراك - Imtihan*\n\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
-            message += `👤 *العميل:* ${currentUser.name || 'غير محدد'}\n`;
-            message += `📧 *البريد:* ${currentUser.email || 'غير محدد'}\n`;
-            message += `📱 *الهاتف:* ${currentUser.phone || 'غير محدد'}\n`;
+            message += `*العميل:* ${currentUser.name || 'غير محدد'}\n`;
+            message += `*البريد:* ${currentUser.email || 'غير محدد'}\n`;
+            message += `*الهاتف:* ${currentUser.phone || 'غير محدد'}\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
             message += `${planIcon} *الباقة الحالية:* ${plan?.name || sub.planId || 'مجانية'}\n`;
-            message += `💰 *السعر:* ${plan?.price || 0} ج\n`;
-            message += `📊 *الامتحانات المتبقية:* ${remaining}\n`;
-            message += `📅 *تاريخ الانتهاء:* ${formattedExpiry}\n`;
+            message += `*السعر:* ${plan?.price || 0} ج\n`;
+            message += `*الامتحانات المتبقية:* ${remaining}\n`;
+            message += `*تاريخ الانتهاء:* ${formattedExpiry}\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
-            message += `🔄 *نوع الطلب:* تجديد اشتراك\n`;
-            message += `📅 *تاريخ الطلب:* ${new Date().toLocaleDateString('ar-EG')}\n`;
-            message += `🕐 *الوقت:* ${new Date().toLocaleTimeString('ar-EG')}\n`;
+            message += `*نوع الطلب:* تجديد اشتراك\n`;
+            message += `*تاريخ الطلب:* ${new Date().toLocaleDateString('ar-EG')}\n`;
+            message += `*الوقت:* ${new Date().toLocaleTimeString('ar-EG')}\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
-            message += `🌟 *شكراً لاستخدامك Imtihan!*`;
+            message += `*شكراً لاستخدامك Imtihan!*`;
             
             const encodedMessage = encodeURIComponent(message);
             window.open(`https://wa.me/201144100018?text=${encodedMessage}`, '_blank');
@@ -4331,7 +4387,7 @@ function sendRenewalRequestFromUser() {
 
 async function refreshExamLimit() {
     if (!currentUser) {
-        console.log('⚠️ لا يوجد مستخدم مسجل');
+        console.log('لا يوجد مستخدم مسجل');
         return;
     }
     
@@ -4340,7 +4396,7 @@ async function refreshExamLimit() {
             await loadPlans();
         }
         
-        // ✅ استخدام الدالة الجديدة لحساب المتبقي
+        // استخدام الدالة الجديدة لحساب المتبقي
         const remaining = await getRemainingExamsForUser(currentUser.uid);
         
         // جلب الاشتراك لعرض التفاصيل
@@ -4362,19 +4418,19 @@ async function refreshExamLimit() {
         const now = new Date();
         const daysRemaining = Math.ceil((expiryDate - now) / (1000 * 60 * 60 * 24));
         
-        // ✅ تحديث عداد الامتحانات في صفحة الحساب
+        // تحديث عداد الامتحانات في صفحة الحساب
         const accountRemaining = document.getElementById('accountRemaining');
         if (accountRemaining) {
             accountRemaining.innerText = `الامتحانات المتبقية: ${remaining} من ${maxExams}`;
         }
         
-        // ✅ تحديث العداد في صفحة إنشاء الامتحان
+        // تحديث العداد في صفحة إنشاء الامتحان
         const remainingCountElement = document.getElementById('remainingCount');
         if (remainingCountElement) {
             remainingCountElement.innerText = remaining;
         }
         
-        // ✅ تحديث رسالة التحذير
+        // تحديث رسالة التحذير
         const limitMsg = document.getElementById('limitMsg');
         const warning = document.getElementById('examLimitWarning');
         
@@ -4384,26 +4440,26 @@ async function refreshExamLimit() {
             warning.classList.remove('hidden');
             
             if (sub.planId === 'free') {
-                // ✅ المجاني: انتظر حتى التجديد
+                // المجاني: انتظر حتى التجديد
                 warning.className = 'bg-amber-50 border border-amber-200 rounded-xl p-3 mb-4';
                 limitMsg.innerHTML = `
                     <div class="text-right">
                         <div class="flex items-center gap-3 mb-2">
                             <i class="fas fa-clock text-amber-600 text-2xl"></i>
-                            <span class="font-bold text-amber-800 text-lg">⏳ لقد استنفذت امتحاناتك!</span>
+                            <span class="font-bold text-amber-800 text-lg"><i class="fas fa-hourglass-half"></i> لقد استنفذت امتحاناتك!</span>
                         </div>
                         <p class="text-gray-700 mb-2">
                             <i class="fas fa-calendar-alt ml-1"></i> 
                             <strong>موعد التجديد التلقائي:</strong> ${formattedDate}
                         </p>
                         <p class="text-gray-600">
-                            💡 سيتم تجديد ${maxExams} امتحان تلقائياً في ${formattedDate}
+                            <i class="fas fa-lightbulb"></i> سيتم تجديد ${maxExams} امتحان تلقائياً في ${formattedDate}
                             ${daysRemaining > 0 ? `(متبقي ${daysRemaining} يوم)` : '(اليوم هو موعد التجديد!)'}
                         </p>
                         ${daysRemaining <= 0 ? `
                             <button onclick="forceRenewFreeForUser('${currentUser.uid}')" 
                                 class="mt-3 bg-green-600 text-white px-6 py-2 rounded-lg font-bold hover:bg-green-700 transition">
-                                🔄 تجديد الآن
+                                <i class="fas fa-rotate"></i> تجديد الآن
                             </button>
                         ` : `
                             <div class="bg-amber-100 p-3 rounded-lg mt-2">
@@ -4416,13 +4472,13 @@ async function refreshExamLimit() {
                     </div>
                 `;
             } else {
-                // ❌ المدفوع: انتهت الصلاحية أو الامتحانات
+                // المدفوع: انتهت الصلاحية أو الامتحانات
                 warning.className = 'bg-red-50 border border-red-200 rounded-xl p-3 mb-4';
                 limitMsg.innerHTML = `
                     <div class="text-right">
                         <div class="flex items-center gap-3 mb-2">
                             <i class="fas fa-exclamation-triangle text-red-600 text-2xl"></i>
-                            <span class="font-bold text-red-800 text-lg">⚠️ انتهت صلاحية باقتك!</span>
+                            <span class="font-bold text-red-800 text-lg"><i class="fas fa-triangle-exclamation"></i> انتهت صلاحية باقتك!</span>
                         </div>
                         <p class="text-gray-700 mb-2">
                             <i class="fas fa-calendar-alt ml-1"></i> 
@@ -4448,12 +4504,12 @@ async function refreshExamLimit() {
             warning.className = 'bg-green-50 border border-green-200 rounded-xl p-3 mb-4';
             
             const isFree = sub.planId === 'free';
-            let expiryMsg = isFree ? `🔄 يتجدد تلقائياً في ${formattedDate}` : `📅 ينتهي في ${formattedDate}`;
+            let expiryMsg = isFree ? `<i class="fas fa-rotate"></i> يتجدد تلقائياً في ${formattedDate}` : `<i class="fas fa-calendar-days"></i> ينتهي في ${formattedDate}`;
             
             limitMsg.innerHTML = `
                 <div class="flex items-center justify-between flex-wrap gap-2">
                     <div>
-                        <span class="font-bold text-green-600">✅ متبقي ${remaining} امتحان</span>
+                        <span class="font-bold text-green-600"><i class="fas fa-circle-check"></i> متبقي ${remaining} امتحان</span>
                         <span class="text-gray-500 text-sm mr-2">من ${maxExams}</span>
                     </div>
                     <div class="text-sm text-gray-500">
@@ -4473,7 +4529,7 @@ async function refreshExamLimit() {
         await updateAccountPageSubscription(currentUser.uid);
         
     } catch (error) {
-        console.error('❌ خطأ في تحديث حد الامتحانات:', error);
+        console.error('خطأ في تحديث حد الامتحانات:', error);
     }
 }
 
@@ -4508,7 +4564,7 @@ async function forceRenewFreeForUser(userId) {
         div.innerHTML = `
             <div class="flex justify-between items-center mb-2">
                 <strong>سؤال جديد</strong>
-                <button type="button" onclick="this.closest('.question-builder').remove()" class="text-red-500 hover:text-red-700">✖</button>
+                <button type="button" onclick="this.closest('.question-builder').remove()" class="text-red-500 hover:text-red-700"><i class="fas fa-xmark"></i></button>
             </div>
             <input type="text" placeholder="نص السؤال" class="q-text w-full p-2 border rounded mb-2">
             <select class="q-type w-full p-2 border rounded mb-2" onchange="updateType(this)">
@@ -4649,7 +4705,7 @@ async function createNewExam() {
         return false;
     }
     
-    // ✅ التحقق من وجود امتحانات متبقية قبل الإنشاء
+    // التحقق من وجود امتحانات متبقية قبل الإنشاء
     const __editId = window.__editingExamId || null;
     const remaining = __editId ? 1 : await getRemainingExamsForUser(currentUser.uid);
     
@@ -4678,14 +4734,14 @@ async function createNewExam() {
                             <div class="text-right">
                                 <div class="flex items-center gap-3 mb-2">
                                     <i class="fas fa-clock text-amber-600 text-2xl"></i>
-                                    <span class="font-bold text-amber-800 text-lg">⏳ لقد استنفذت امتحاناتك!</span>
+                                    <span class="font-bold text-amber-800 text-lg"><i class="fas fa-hourglass-half"></i> لقد استنفذت امتحاناتك!</span>
                                 </div>
                                 <p class="text-gray-700 mb-2">
                                     <i class="fas fa-calendar-alt ml-1"></i> 
                                     <strong>موعد التجديد التلقائي:</strong> ${formattedDate}
                                 </p>
                                 <p class="text-gray-600">
-                                    💡 سيتم تجديد 5 امتحانات تلقائياً في ${formattedDate}
+                                    <i class="fas fa-lightbulb"></i> سيتم تجديد 5 امتحانات تلقائياً في ${formattedDate}
                                 </p>
                                 <div class="bg-amber-100 p-3 rounded-lg mt-2">
                                     <p class="text-amber-800 text-sm">
@@ -4710,7 +4766,7 @@ async function createNewExam() {
                             <div class="text-right">
                                 <div class="flex items-center gap-3 mb-2">
                                     <i class="fas fa-exclamation-triangle text-red-600 text-2xl"></i>
-                                    <span class="font-bold text-red-800 text-lg">⚠️ انتهت صلاحية باقتك!</span>
+                                    <span class="font-bold text-red-800 text-lg"><i class="fas fa-triangle-exclamation"></i> انتهت صلاحية باقتك!</span>
                                 </div>
                                 <p class="text-gray-700 mb-2">
                                     <i class="fas fa-calendar-alt ml-1"></i> 
@@ -4776,7 +4832,7 @@ async function createNewExam() {
     };
     
     try {
-        // ✅ حفظ الامتحان في قاعدة البيانات
+        // حفظ الامتحان في قاعدة البيانات
         if (__editId) {
             const old = exams.find(e => e.id === __editId) || {};
             Object.assign(examData, { creatorId: old.creatorId || examData.creatorId, creatorName: old.creatorName || examData.creatorName, createdAt: old.createdAt || examData.createdAt, isActive: old.isActive !== false, updatedAt: new Date().toISOString() });
@@ -4791,10 +4847,10 @@ async function createNewExam() {
         }
         await db.ref(`exams/${examId}`).set(examData);
         
-        // ✅ إضافة الامتحان إلى المصفوفة المحلية
+        // إضافة الامتحان إلى المصفوفة المحلية
         exams.push(examData);
         
-        // ✅ ✅ ✅ زيادة عدد الامتحانات المستخدمة في الاشتراك
+        // زيادة عدد الامتحانات المستخدمة في الاشتراك
         await incrementUsedExams(currentUser.uid);
         
         // إنشاء رابط الامتحان
@@ -4803,10 +4859,10 @@ async function createNewExam() {
         // عرض نافذة الرابط
         showExamLinkPopup(examLink, title, className);
         
-        // ✅ تحديث العداد وعرض الامتحانات المتبقية
+        // تحديث العداد وعرض الامتحانات المتبقية
         await refreshExamLimit();
         
-        // ✅ تحديث صفحة الحساب
+        // تحديث صفحة الحساب
         await updateAccountPageSubscription(currentUser.uid);
         
         // إعادة تعيين النموذج
@@ -4908,7 +4964,7 @@ async function renewFreeSubscription(userId) {
         
         await db.ref(`subscriptions/${userId}`).set(updatedSub);
         
-        console.log(`✅ تجديد تلقائي للمجاني ${userId} حتى ${newExpiry.toLocaleDateString('ar-EG')}`);
+        console.log(`تجديد تلقائي للمجاني ${userId} حتى ${newExpiry.toLocaleDateString('ar-EG')}`);
         return updatedSub;
         
     } catch (error) {
@@ -4935,12 +4991,12 @@ async function renewPaidSubscription(userId) {
             return null;
         }
         
-        // ✅ حساب تاريخ التجديد الجديد: شهر من تاريخ الانتهاء القديم
+        // حساب تاريخ التجديد الجديد: شهر من تاريخ الانتهاء القديم
         const oldExpiry = new Date(sub.expiryDate);
         const newExpiry = new Date(oldExpiry);
         newExpiry.setMonth(newExpiry.getMonth() + 1);
         
-        // ✅ ✅ ✅ إعادة تعيين عدد الامتحانات إلى الحد الأقصى للباقة (وليس الإضافة)
+        // إعادة تعيين عدد الامتحانات إلى الحد الأقصى للباقة (وليس الإضافة)
         const updatedSub = {
             ...sub,
             startDate: oldExpiry.toISOString(),
@@ -4948,17 +5004,17 @@ async function renewPaidSubscription(userId) {
             isActive: true,
             renewedCount: (sub.renewedCount || 0) + 1,
             lastRenewalDate: new Date().toISOString(),
-            // ✅ إعادة تعيين الامتحانات المستخدمة إلى 0 (أي يرجع العدد كاملاً)
+            // إعادة تعيين الامتحانات المستخدمة إلى 0 (أي يرجع العدد كاملاً)
             examsUsed: 0,
-            // ✅ حفظ عدد الامتحانات التي تم تجديدها (للتوثيق)
+            // حفظ عدد الامتحانات التي تم تجديدها (للتوثيق)
             lastRenewedExamsCount: plan.examsCount
         };
         
         await db.ref(`subscriptions/${userId}`).set(updatedSub);
         
-        console.log(`✅ تم تجديد الباقة ${plan.name} للمستخدم ${userId}`);
-        console.log(`📊 عدد الامتحانات: ${plan.examsCount} (تم إعادة تعيينها)`);
-        console.log(`📅 تاريخ الانتهاء الجديد: ${newExpiry.toLocaleDateString('ar-EG')}`);
+        console.log(`تم تجديد الباقة ${plan.name} للمستخدم ${userId}`);
+        console.log(`عدد الامتحانات: ${plan.examsCount} (تم إعادة تعيينها)`);
+        console.log(`تاريخ الانتهاء الجديد: ${newExpiry.toLocaleDateString('ar-EG')}`);
         
         return updatedSub;
         
@@ -4987,7 +5043,7 @@ async function getRemainingExamsForUser(userId) {
         const plan = plans.find(p => p.id === sub.planId) || plans.find(p => p.id === 'free');
         const maxExams = (plan?.examsCount || 5) + (Number(sub.extraExams) || 0);
         
-        // ✅ إذا كانت الباقة مجانية
+        // إذا كانت الباقة مجانية
         if (sub.planId === 'free') {
             if (now > expiryDate) {
                 await renewFreeSubscription(userId);
@@ -4997,9 +5053,9 @@ async function getRemainingExamsForUser(userId) {
             return Math.max(0, maxExams - used);
         }
         
-        // ✅ الباقات المدفوعة
+        // الباقات المدفوعة
         else {
-            // ✅ إذا انتهت الصلاحية: يتجدد تلقائياً فقط لو التجديد التلقائي مفعّل من الأدمن
+            // إذا انتهت الصلاحية: يتجدد تلقائياً فقط لو التجديد التلقائي مفعّل من الأدمن
             if (now > expiryDate) {
                 if (sub.autoRenew === true) {
                     let cur = sub, tries = 0;
@@ -5014,7 +5070,7 @@ async function getRemainingExamsForUser(userId) {
                 return 0;
             }
             
-            // ✅ حساب الامتحانات المتبقية من الاشتراك
+            // حساب الامتحانات المتبقية من الاشتراك
             // نستخدم examsUsed المخزنة في الاشتراك
             const usedExams = sub.examsUsed || 0;
             const remaining = Math.max(0, maxExams - usedExams);
@@ -5035,7 +5091,7 @@ async function getRemainingExamsForUser(userId) {
 async function renderSubscriptionsListAdmin() {
     const container = document.getElementById('subscriptionsList');
     if (!container) {
-        console.warn('⚠️ عنصر subscriptionsList غير موجود');
+        console.warn('عنصر subscriptionsList غير موجود');
         return;
     }
     
@@ -5057,7 +5113,7 @@ async function renderSubscriptionsListAdmin() {
             container.innerHTML = `
                 <div class="text-center p-8 bg-gray-50 rounded-xl">
                     <i class="fas fa-users text-4xl text-gray-300 mb-3"></i>
-                    <p class="text-gray-500 text-lg">📭 لا يوجد عملاء مشتركين في باقات مدفوعة حالياً</p>
+                    <p class="text-gray-500 text-lg"><i class="fas fa-inbox"></i> لا يوجد عملاء مشتركين في باقات مدفوعة حالياً</p>
                     <p class="text-sm text-gray-400">سيظهر هنا العملاء الذين اشتروا باقات مدفوعة</p>
                 </div>
             `;
@@ -5070,10 +5126,10 @@ async function renderSubscriptionsListAdmin() {
             const userData = usersMap[uid] || {};
             const plan = plans.find(p => p.id === sub.planId);
             
-            // ✅ حساب الامتحانات المتبقية
+            // حساب الامتحانات المتبقية
             const remaining = await getRemainingExamsForUser(uid);
             
-            // ✅ حساب عدد الامتحانات المستخدمة (الفرق بين الحد الأقصى والمتبقي)
+            // حساب عدد الامتحانات المستخدمة (الفرق بين الحد الأقصى والمتبقي)
             const maxExams = (plan?.examsCount || 0) + (Number(sub.extraExams) || 0);
             const usedExams = Math.max(0, maxExams - remaining);
             
@@ -5086,7 +5142,7 @@ async function renderSubscriptionsListAdmin() {
             const now = new Date();
             const isExpired = now > expiryDate;
             
-            // ✅ نسبة استخدام الامتحانات
+            // نسبة استخدام الامتحانات
             const usagePercent = maxExams > 0 ? Math.round((usedExams / maxExams) * 100) : 0;
             
             const safeName = String(userData.name || 'مستخدم').replace(/['"\\<>]/g, '');
@@ -5164,16 +5220,16 @@ function confirmRenewSubscription(userId, userName, planName, maxExams) {
                 <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <i class="fas fa-sync-alt text-amber-500 text-3xl animate-spin" style="animation-duration: 3s;"></i>
                 </div>
-                <h3 class="text-xl font-bold text-gray-800 mb-2">🔄 تأكيد تجديد الباقة</h3>
+                <h3 class="text-xl font-bold text-gray-800 mb-2"><i class="fas fa-rotate"></i> تأكيد تجديد الباقة</h3>
                 <div class="bg-gray-50 rounded-xl p-4 mb-4 text-right">
-                    <p class="text-sm text-gray-600"><strong>👤 العميل:</strong> ${userName}</p>
-                    <p class="text-sm text-gray-600"><strong>📦 الباقة:</strong> ${planName}</p>
-                    <p class="text-sm text-gray-600"><strong>📊 عدد الامتحانات:</strong> ${maxExams} امتحان</p>
+                    <p class="text-sm text-gray-600"><strong><i class="fas fa-user"></i> العميل:</strong> ${userName}</p>
+                    <p class="text-sm text-gray-600"><strong><i class="fas fa-box"></i> الباقة:</strong> ${planName}</p>
+                    <p class="text-sm text-gray-600"><strong><i class="fas fa-chart-column"></i> عدد الامتحانات:</strong> ${maxExams} امتحان</p>
                     <p class="text-sm text-amber-600 font-semibold mt-2">
-                        ⚠️ سيتم إعادة تعيين الامتحانات إلى ${maxExams} بغض النظر عن المتبقي
+                        <i class="fas fa-triangle-exclamation"></i> سيتم إعادة تعيين الامتحانات إلى ${maxExams} بغض النظر عن المتبقي
                     </p>
                     <p class="text-sm text-green-600">
-                        ✅ سيتم تمديد تاريخ الانتهاء بشهر واحد
+                        <i class="fas fa-circle-check"></i> سيتم تمديد تاريخ الانتهاء بشهر واحد
                     </p>
                 </div>
                 <div class="flex gap-3">
@@ -5220,7 +5276,7 @@ async function executeRenewSubscription(userId) {
         // إغلاق نافذة التأكيد
         closeRenewConfirmPopup();
         
-        // ✅ تنفيذ التجديد
+        // تنفيذ التجديد
         const updatedSub = await renewPaidSubscription(userId);
         
         if (updatedSub) {
@@ -5229,7 +5285,7 @@ async function executeRenewSubscription(userId) {
             const userData = userSnap.val() || {};
             const plan = plans.find(p => p.id === updatedSub.planId);
             
-            // ✅ عرض رسالة نجاح مع تفاصيل التجديد
+            // عرض رسالة نجاح مع تفاصيل التجديد
             const expiryDate = new Date(updatedSub.expiryDate);
             const formattedExpiry = expiryDate.toLocaleDateString('ar-EG', {
                 year: 'numeric',
@@ -5241,10 +5297,10 @@ async function executeRenewSubscription(userId) {
             showToast(`📊 تم إعادة تعيين الامتحانات إلى ${plan?.examsCount || 0}`);
             showToast(`📅 تاريخ الانتهاء الجديد: ${formattedExpiry}`);
             
-            // ✅ تحديث القائمة
+            // تحديث القائمة
             await renderSubscriptionsListAdmin();
             
-            // ✅ تحديث صفحة الباقات إذا كانت مفتوحة
+            // تحديث صفحة الباقات إذا كانت مفتوحة
             const plansPage = document.getElementById('upgradePage');
             if (plansPage && !plansPage.classList.contains('hidden-page')) {
                 await refreshPlansPage();
@@ -5286,7 +5342,7 @@ async function renewPaidSubscriptionFromAdmin(userId) {
         }
         const sub = subSnap.val();
         
-        // ✅ تجديد الباقة المدفوعة
+        // تجديد الباقة المدفوعة
         const updatedSub = await renewPaidSubscription(userId);
         
         if (updatedSub) {
@@ -5339,19 +5395,19 @@ async function viewSubscriptionDetailsAdmin(userId) {
         document.getElementById('subDetailsContent').innerHTML = `
             <div class="text-right space-y-3">
                 <div class="bg-gray-50 p-4 rounded-lg">
-                    <p><strong>📦 الباقة:</strong> ${plan?.name || sub.planId}</p>
-                    <p><strong>💰 السعر:</strong> ${plan?.price || 0} ج</p>
-                    <p><strong>📊 عدد الامتحانات:</strong> ${plan?.examsCount || 0} شهرياً</p>
-                    <p><strong>✅ الامتحانات المتبقية:</strong> ${remaining}</p>
+                    <p><strong><i class="fas fa-box"></i> الباقة:</strong> ${plan?.name || sub.planId}</p>
+                    <p><strong><i class="fas fa-coins"></i> السعر:</strong> ${plan?.price || 0} ج</p>
+                    <p><strong><i class="fas fa-chart-column"></i> عدد الامتحانات:</strong> ${plan?.examsCount || 0} شهرياً</p>
+                    <p><strong><i class="fas fa-circle-check"></i> الامتحانات المتبقية:</strong> ${remaining}</p>
                 </div>
                 <div class="bg-gray-50 p-4 rounded-lg">
-                    <p><strong>📅 تاريخ البدء:</strong> ${startDate}</p>
-                    <p><strong>📅 تاريخ الانتهاء:</strong> ${formattedExpiry}</p>
-                    <p><strong>🔄 عدد مرات التجديد:</strong> ${sub.renewedCount || 0}</p>
+                    <p><strong><i class="fas fa-calendar-days"></i> تاريخ البدء:</strong> ${startDate}</p>
+                    <p><strong><i class="fas fa-calendar-days"></i> تاريخ الانتهاء:</strong> ${formattedExpiry}</p>
+                    <p><strong><i class="fas fa-rotate"></i> عدد مرات التجديد:</strong> ${sub.renewedCount || 0}</p>
                 </div>
                 <div class="bg-gray-50 p-4 rounded-lg">
-                    <p><strong>📱 الهاتف:</strong> ${userData.phone || 'غير محدد'}</p>
-                    <p><strong>📧 البريد:</strong> ${userData.email || 'غير محدد'}</p>
+                    <p><strong><i class="fas fa-mobile-screen"></i> الهاتف:</strong> ${userData.phone || 'غير محدد'}</p>
+                    <p><strong><i class="fas fa-envelope"></i> البريد:</strong> ${userData.email || 'غير محدد'}</p>
                 </div>
             </div>
         `;
@@ -5392,22 +5448,22 @@ function sendRenewalWhatsApp(userId) {
             });
             
             // بناء رسالة واتساب
-            let message = `📋 *طلب تجديد اشتراك - Imtihan*\n\n`;
+            let message = `*طلب تجديد اشتراك - Imtihan*\n\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
-            message += `👤 *العميل:* ${userData.name || 'غير محدد'}\n`;
-            message += `📧 *البريد:* ${userData.email || 'غير محدد'}\n`;
-            message += `📱 *الهاتف:* ${userData.phone || 'غير محدد'}\n`;
+            message += `*العميل:* ${userData.name || 'غير محدد'}\n`;
+            message += `*البريد:* ${userData.email || 'غير محدد'}\n`;
+            message += `*الهاتف:* ${userData.phone || 'غير محدد'}\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
-            message += `📦 *الباقة الحالية:* ${plan?.name || sub.planId}\n`;
-            message += `💰 *السعر:* ${plan?.price || 0} ج\n`;
-            message += `📊 *الامتحانات المتبقية:* ${remaining}\n`;
-            message += `📅 *تاريخ الانتهاء:* ${formattedExpiry}\n`;
+            message += `*الباقة الحالية:* ${plan?.name || sub.planId}\n`;
+            message += `*السعر:* ${plan?.price || 0} ج\n`;
+            message += `*الامتحانات المتبقية:* ${remaining}\n`;
+            message += `*تاريخ الانتهاء:* ${formattedExpiry}\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
-            message += `🔄 *نوع الطلب:* تجديد اشتراك\n`;
-            message += `📅 *تاريخ الطلب:* ${new Date().toLocaleDateString('ar-EG')}\n`;
-            message += `🕐 *الوقت:* ${new Date().toLocaleTimeString('ar-EG')}\n`;
+            message += `*نوع الطلب:* تجديد اشتراك\n`;
+            message += `*تاريخ الطلب:* ${new Date().toLocaleDateString('ar-EG')}\n`;
+            message += `*الوقت:* ${new Date().toLocaleTimeString('ar-EG')}\n`;
             message += `━━━━━━━━━━━━━━━━━━\n`;
-            message += `🌟 *شكراً لاستخدامك Imtihan!*`;
+            message += `*شكراً لاستخدامك Imtihan!*`;
             
             const encodedMessage = encodeURIComponent(message);
             window.open(`https://wa.me/201144100018?text=${encodedMessage}`, '_blank');
@@ -5447,7 +5503,7 @@ async function checkAutoRenewal() {
         
         const sub = subSnapshot.val();
         
-        // ✅ فقط المجانية تتجدد تلقائياً
+        // فقط المجانية تتجدد تلقائياً
         if (sub.planId !== 'free') return;
         
         const now = new Date();
@@ -5527,17 +5583,17 @@ async function autoRenewSubscriptions() {
         const now = new Date();
         const expiryDate = new Date(sub.expiryDate);
         
-        // ✅ إذا انتهت صلاحية الاشتراك أو تبقى أقل من يوم
+        // إذا انتهت صلاحية الاشتراك أو تبقى أقل من يوم
         const daysRemaining = (expiryDate - now) / (1000 * 60 * 60 * 24);
         
         if (daysRemaining <= 1) {
-            console.log('🔄 جاري تجديد الاشتراك...');
+            console.log('جاري تجديد الاشتراك...');
             
-            // ✅ حساب تاريخ التجديد الجديد (شهر من الآن)
+            // حساب تاريخ التجديد الجديد (شهر من الآن)
             const newExpiry = new Date();
             newExpiry.setMonth(newExpiry.getMonth() + 1);
             
-            // ✅ تحديث الاشتراك
+            // تحديث الاشتراك
             const updatedSub = {
                 ...sub,
                 startDate: now.toISOString(),
@@ -5548,7 +5604,7 @@ async function autoRenewSubscriptions() {
             
             await db.ref(`subscriptions/${currentUser.uid}`).set(updatedSub);
             
-            // ✅ تحديث المصفوفة المحلية
+            // تحديث المصفوفة المحلية
             const index = subscriptions.findIndex(s => s.userId === currentUser.uid);
             if (index !== -1) {
                 subscriptions[index] = updatedSub;
@@ -5557,15 +5613,15 @@ async function autoRenewSubscriptions() {
             }
             
             showToast('🔄 تم تجديد اشتراكك المجاني تلقائياً!');
-            console.log('✅ تم تجديد الاشتراك حتى:', newExpiry.toLocaleDateString('ar-EG'));
+            console.log('تم تجديد الاشتراك حتى:', newExpiry.toLocaleDateString('ar-EG'));
             
-            // ✅ تحديث الواجهة
+            // تحديث الواجهة
             refreshExamLimit();
             refreshAccountPage();
         }
         
     } catch (error) {
-        console.error('❌ خطأ في تجديد الاشتراك:', error);
+        console.error('خطأ في تجديد الاشتراك:', error);
     }
 }
     function showExamLinkPopup(link, title, className) {
@@ -5578,11 +5634,11 @@ async function autoRenewSubscriptions() {
                     <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                         <i class="fas fa-check text-green-500 text-3xl"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-2">✅ تم إنشاء الامتحان بنجاح!</h3>
+                    <h3 class="text-xl font-bold mb-2"><i class="fas fa-circle-check"></i> تم إنشاء الامتحان بنجاح!</h3>
                     <p class="text-gray-600 mb-1">${title}</p>
-                    <p class="text-indigo-600 text-sm mb-4">📚 ${className}</p>
+                    <p class="text-indigo-600 text-sm mb-4"><i class="fas fa-book"></i> ${className}</p>
                     <div class="bg-gray-100 p-3 rounded-lg mb-4">
-                        <p class="text-xs text-gray-500 mb-1">🔗 رابط الامتحان:</p>
+                        <p class="text-xs text-gray-500 mb-1"><i class="fas fa-link"></i> رابط الامتحان:</p>
                         <p class="text-sm break-all font-mono">${link}</p>
                     </div>
                     <div class="flex gap-3">
@@ -5672,13 +5728,13 @@ function renderExam(examId) {
                            onmouseover="this.style.borderColor='#22c55e'; this.style.background='#ecfdf5'"
                            onmouseout="this.style.borderColor='transparent'; this.style.background='#f8fafc'">
                         <input type="radio" name="q${idx}" value="صح" style="width: 20px; height: 20px; accent-color: #22c55e; cursor: pointer;">
-                        <span style="font-size: 16px; color: #1e293b; flex: 1; text-align: right;">✅ صح</span>
+                        <span style="font-size: 16px; color: #1e293b; flex: 1; text-align: right;"><i class="fas fa-circle-check"></i> صح</span>
                     </label>
                     <label style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: #f8fafc; border-radius: 12px; cursor: pointer; transition: all 0.2s; border: 2px solid transparent; flex: 1;"
                            onmouseover="this.style.borderColor='#ef4444'; this.style.background='#fef2f2'"
                            onmouseout="this.style.borderColor='transparent'; this.style.background='#f8fafc'">
                         <input type="radio" name="q${idx}" value="خطأ" style="width: 20px; height: 20px; accent-color: #ef4444; cursor: pointer;">
-                        <span style="font-size: 16px; color: #1e293b; flex: 1; text-align: right;">❌ خطأ</span>
+                        <span style="font-size: 16px; color: #1e293b; flex: 1; text-align: right;"><i class="fas fa-circle-xmark"></i> خطأ</span>
                     </label>
                 `;
             }
@@ -5703,7 +5759,7 @@ function renderExam(examId) {
                         <span style="background: #fef3c7; color: #d97706; padding: 2px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">${q.score} ${Number(q.score) === 1 ? 'درجة' : 'درجات'}</span>
                     </div>
                     ${essayFieldHtml(idx)}
-                    <p style="font-size: 12px; color: #94a3b8; margin-top: 6px;">📌 سيتم تصحيح إجابتك تلقائياً</p>
+                    <p style="font-size: 12px; color: #94a3b8; margin-top: 6px;"><i class="fas fa-thumbtack"></i> سيتم تصحيح إجابتك تلقائياً</p>
                 </div>
             `;
         }
@@ -5721,7 +5777,7 @@ function renderExam(examId) {
                 </div>
                 <div style="font-size: 15px; font-weight: 700; text-align: center; flex: 1; min-width: 60px;">${exam.title}</div>
                 <div style="background: rgba(255,255,255,0.15); padding: 4px 14px; border-radius: 30px; text-align: center; min-width: 60px;">
-                    <div style="font-size: 9px; opacity: 0.7;">⏱ متبقي</div>
+                    <div style="font-size: 9px; opacity: 0.7;"><i class="fas fa-stopwatch"></i> متبقي</div>
                     <div id="timerDisplay" style="font-size: 20px; font-weight: 700; letter-spacing: 1px; line-height: 1.2;">${exam.duration}:00</div>
                 </div>
             </div>
@@ -5736,7 +5792,7 @@ function renderExam(examId) {
                             style="width: 100%; background: linear-gradient(135deg, #22c55e, #16a34a); color: white; padding: 16px; border-radius: 14px; font-size: 18px; font-weight: 700; border: none; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 8px 25px rgba(34, 197, 94, 0.3); margin-top: 16px;"
                             onmouseover="this.style.transform='scale(1.02)'" 
                             onmouseout="this.style.transform='scale(1)'">
-                        📤 إرسال الإجابات
+                        <i class="fas fa-share-from-square"></i> إرسال الإجابات
                     </button>
                 </form>
             </div>
@@ -5924,6 +5980,7 @@ async function submitStudentExam(event, examId) {
     
     await db.ref(`results/${result.id}`).set(result);
     results.push(result);
+    pushResultToApis(result, exam);
     
     markExamAsTaken(examId, studentName, studentNumber, true);
     
@@ -5989,20 +6046,20 @@ function showResultToStudent(result, exam) {
     const pct = Math.max(0, Math.min(100, Number(result.percentage) || 0));
     const ringColor = result.passed ? '#10b981' : '#ef4444';
     const autoNote = result.submitType === 'violations'
-        ? '<div class="rs-note">🚨 تم قفل الامتحان وتسليمه تلقائياً بسبب تكرار المخالفات (3 مخالفات).</div>'
-        : (result.submitType === 'timeout' ? '<div class="rs-note" style="background:#eef2ff;color:#3730a3">⏱️ تم تسليم الامتحان تلقائياً لانتهاء الوقت.</div>' : '');
+        ? '<div class="rs-note"><i class="fas fa-bell"></i> تم قفل الامتحان وتسليمه تلقائياً بسبب تكرار المخالفات (3 مخالفات).</div>'
+        : (result.submitType === 'timeout' ? '<div class="rs-note" style="background:#eef2ff;color:#3730a3"><i class="fas fa-stopwatch"></i> تم تسليم الامتحان تلقائياً لانتهاء الوقت.</div>' : '');
 
     const qHtml = answers.map((a, i) => {
         const cls = a.isCorrect === true ? 'ok' : (a.isCorrect === 'جزئي' ? 'mid' : 'no');
-        const label = a.isCorrect === true ? '✅ صحيحة' : (a.isCorrect === 'جزئي' ? '⚠️ جزئية' : '❌ خاطئة');
+        const label = a.isCorrect === true ? '<i class="fas fa-circle-check"></i> صحيحة' : (a.isCorrect === 'جزئي' ? '<i class="fas fa-triangle-exclamation"></i> جزئية' : '<i class="fas fa-circle-xmark"></i> خاطئة');
         const hasMax = a.maxScore !== undefined && a.maxScore !== null;
         const sc = hasMax ? `${fmt(a.score)} / ${fmt(a.maxScore)}` : fmt(a.score);
         const mine = (a.userAnswer === undefined || a.userAnswer === null || String(a.userAnswer).trim() === '') ? 'لم يجب' : a.userAnswer;
         return `<div class="rs-q ${cls}">
             <div class="rs-qh"><div class="rs-qt">${i + 1}. ${esc(a.question)}</div><span class="rs-chip">${label} · ${sc}</span></div>
-            <div class="rs-line">✍️ إجابتك: ${esc(mine)}</div>
-            ${a.isCorrect !== true ? `<div class="rs-line good">✓ الإجابة الصحيحة: ${esc(a.correctAnswer)}</div>` : ''}
-            ${a.aiFeedback ? `<div class="rs-line fb">💬 ${esc(a.aiFeedback)}</div>` : ''}
+            <div class="rs-line"><i class="fas fa-pen-nib"></i> إجابتك: ${esc(mine)}</div>
+            ${a.isCorrect !== true ? `<div class="rs-line good"><i class="fas fa-check"></i> الإجابة الصحيحة: ${esc(a.correctAnswer)}</div>` : ''}
+            ${a.aiFeedback ? `<div class="rs-line fb"><i class="fas fa-comment"></i> ${esc(a.aiFeedback)}</div>` : ''}
         </div>`;
     }).join('');
 
@@ -6012,10 +6069,10 @@ function showResultToStudent(result, exam) {
     <div class="rs-wrap">
         <div class="rs-card">
             <div class="rs-head ${result.passed ? 'pass' : 'fail'}">
-                <div class="ic">${result.passed ? '🎉' : '😔'}</div>
+                <div class="ic">${result.passed ? '<i class="fas fa-circle-check"></i>' : '<i class="fas fa-circle-xmark"></i>'}</div>
                 <h2>${result.passed ? 'مبروك! لقد نجحت' : 'للأسف، لم تنجح هذه المرة'}</h2>
                 <p>${esc(exam.title)}</p>
-                <p>📚 ${esc(exam.className || '')} &nbsp;|&nbsp; 👨‍🏫 ${esc(exam.teacherName || exam.creatorName || 'مدرس')}</p>
+                <p><i class="fas fa-book"></i> ${esc(exam.className || '')} &nbsp;|&nbsp; <i class="fas fa-chalkboard-user"></i> ${esc(exam.teacherName || exam.creatorName || 'مدرس')}</p>
             </div>
             <div class="rs-score">
                 <div class="rs-ring" style="--p:${pct};--c:${ringColor}"><div><b>${fmt(pct)}%</b><span>النسبة</span></div></div>
@@ -6032,7 +6089,7 @@ function showResultToStudent(result, exam) {
             </div>
             ${autoNote}
         </div>
-        ${answers.length ? `<div class="rs-card"><h3 class="rs-title">📝 تفاصيل الإجابات</h3><div class="rs-list">${qHtml}</div></div>` : ''}
+        ${answers.length ? `<div class="rs-card"><h3 class="rs-title"><i class="fas fa-file-pen"></i> تفاصيل الإجابات</h3><div class="rs-list">${qHtml}</div></div>` : ''}
         <button class="rs-btn" onclick="closeResultScreen()"><i class="fas fa-home"></i> العودة للرئيسية</button>
     </div>`;
     document.body.appendChild(resultDiv);
@@ -6198,13 +6255,13 @@ function addQuestion() {
     div.innerHTML = `
         <div class="flex justify-between items-center mb-2">
             <strong>سؤال جديد</strong>
-            <button type="button" onclick="this.closest('.question-builder').remove()" class="text-red-500 hover:text-red-700">✖</button>
+            <button type="button" onclick="this.closest('.question-builder').remove()" class="text-red-500 hover:text-red-700"><i class="fas fa-xmark"></i></button>
         </div>
         <input type="text" placeholder="نص السؤال" class="q-text w-full p-2 border rounded mb-2">
         <select class="q-type w-full p-2 border rounded mb-2" onchange="updateType(this)">
             <option value="mcq">اختيار من متعدد</option>
             <option value="truefalse">صح/خطأ</option>
-            <option value="essay">📝 مقالي (سؤال وجواب)</option>
+            <option value="essay">مقالي (سؤال وجواب)</option>
         </select>
         <div class="options-area"></div>
         <input type="number" placeholder="درجة السؤال" class="q-score w-full p-2 border rounded mt-2" value="1" min="0" step="0.5">
@@ -6267,9 +6324,9 @@ function showCompletionMessage() {
             <div class="w-24 h-24 mx-auto bg-green-500 rounded-full flex items-center justify-center mb-6 animate-bounce">
                 <i class="fas fa-check-circle text-white text-5xl"></i>
             </div>
-            <h2 class="text-3xl font-bold text-white mb-4">✅ تم إكمال الامتحان بنجاح!</h2>
+            <h2 class="text-3xl font-bold text-white mb-4"><i class="fas fa-circle-check"></i> تم إكمال الامتحان بنجاح!</h2>
             <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 mb-6">
-                <p class="text-white text-lg mb-2">📝 يرجى انتظار إجابتك لدى المعلم</p>
+                <p class="text-white text-lg mb-2"><i class="fas fa-file-pen"></i> يرجى انتظار إجابتك لدى المعلم</p>
                 <p class="text-indigo-200 text-sm">سيتم مراجعة إجاباتك وإعلامك بالنتيجة قريباً</p>
             </div>
             <div class="text-indigo-200 text-sm">
@@ -6324,7 +6381,7 @@ function resetToNormalMode() {
         refreshExamsList();
         refreshHome();
         
-        // ✅ ✅ ✅ لا نغير العداد هنا (يبقى كما هو)
+        // لا نغير العداد هنا (يبقى كما هو)
         // لا نستدعي refreshExamLimit() هنا حتى لا يتغير العداد
         
         showToast('✅ تم حذف الامتحان');
@@ -6413,12 +6470,12 @@ async function handleGoogleLogin(response) {
         const result = await auth.signInWithCredential(cred);
         const user = result.user;
         
-        // ✅ حفظ صورة المستخدم من Google
+        // حفظ صورة المستخدم من Google
         const userData = {
             name: user.displayName,
             email: user.email,
             phone: user.phoneNumber || '',
-            photoURL: user.photoURL || '',  // ✅ حفظ صورة Google
+            photoURL: user.photoURL || '',  // حفظ صورة Google
             plan: 'free',
             createdAt: new Date().toISOString()
         };
@@ -6449,7 +6506,7 @@ async function handleGoogleLogin(response) {
             photoURL: user.photoURL || userData.photoURL || null
         };
         
-        // ✅ حفظ في localStorage عشان الجلسة
+        // حفظ في localStorage عشان الجلسة
         localStorage.setItem('user_uid', currentUser.uid);
         localStorage.setItem('user_name', currentUser.name);
         localStorage.setItem('user_email', currentUser.email);
@@ -6488,13 +6545,13 @@ async function activateFreePlan(userId) {
         isActive: true,
         renewedCount: 0,
         lastRenewalDate: now.toISOString(),
-        subscriptionType: 'free' // ✅ تحديد نوع الاشتراك
+        subscriptionType: 'free' // تحديد نوع الاشتراك
     };
     
     await db.ref(`subscriptions/${userId}`).set(subscription);
     subscriptions.push(subscription);
     
-    console.log('✅ تم تفعيل الاشتراك المجاني حتى:', expiry.toLocaleDateString('ar-EG'));
+    console.log('تم تفعيل الاشتراك المجاني حتى:', expiry.toLocaleDateString('ar-EG'));
 }
     
     function showTecnoPopup() {
@@ -6741,7 +6798,7 @@ async function activateFreePlan(userId) {
     await auth.signOut();
     currentUser = null;
     
-    // ✅ مسح localStorage
+    // مسح localStorage
     localStorage.removeItem('user_uid');
     localStorage.removeItem('user_name');
     localStorage.removeItem('user_username');
@@ -6768,7 +6825,7 @@ function updateUserUI() {
         
         const avatarInitial = document.getElementById('avatarInitial');
         if (avatarElement) {
-            // ✅ عرض صورة Google في الهيدر
+            // عرض صورة Google في الهيدر
             const userPhoto = currentUser.photoURL || null;
             if (userPhoto) {
                 avatarElement.innerHTML = `
@@ -6796,7 +6853,7 @@ function restoreSession() {
     const name = localStorage.getItem('user_name');
     const username = localStorage.getItem('user_username');
     const email = localStorage.getItem('user_email');
-    const photoURL = localStorage.getItem('user_photo') || null;  // ✅ استعادة الصورة
+    const photoURL = localStorage.getItem('user_photo') || null;  // استعادة الصورة
     const plan = localStorage.getItem('user_plan') || 'free';
     
     if (uid && name) {
@@ -6805,7 +6862,7 @@ function restoreSession() {
             name: name,
             username: username,
             email: email,
-            photoURL: photoURL,  // ✅ تعيين الصورة
+            photoURL: photoURL,  // تعيين الصورة
             plan: plan
         };
         updateUserUI();
@@ -6835,7 +6892,7 @@ if (!currentUser) {
             return;
         }
         
-        // ✅ التحقق من وجود المستخدم في قاعدة البيانات بالهيكل الجديد
+        // التحقق من وجود المستخدم في قاعدة البيانات بالهيكل الجديد
         let userProfile = await getUserProfile(userData.uid);
         
         if (!userProfile) {
@@ -6869,14 +6926,14 @@ if (!currentUser) {
             };
         }
         
-        // ✅ محاولة تسجيل الدخول إلى Firebase Authentication
+        // محاولة تسجيل الدخول إلى Firebase Authentication
         try {
             // استخدام البريد الإلكتروني من البيانات
             const email = userData.email || userData.username.split('@')[0] + '@tecno.com';
             const password = userData.password || 'temppass123';
             
             await auth.signInWithEmailAndPassword(email, password);
-            console.log('✅ تم تسجيل الدخول إلى Firebase Authentication');
+            console.log('تم تسجيل الدخول إلى Firebase Authentication');
         } catch (authError) {
             console.log('خطأ في تسجيل الدخول:', authError.code);
             
@@ -6886,20 +6943,20 @@ if (!currentUser) {
                     const email = userData.email || userData.username.split('@')[0] + '@tecno.com';
                     const password = userData.password || 'temppass123';
                     await auth.createUserWithEmailAndPassword(email, password);
-                    console.log('✅ تم إنشاء حساب في Firebase Authentication');
+                    console.log('تم إنشاء حساب في Firebase Authentication');
                 } catch (createError) {
                     console.log('لا يمكن إنشاء حساب:', createError.code);
                 }
             } else if (authError.code === 'auth/wrong-password') {
                 // محاولة إعادة تعيين كلمة المرور
-                console.log('⚠️ كلمة المرور غير صحيحة، محاولة إعادة تعيين...');
+                console.log('كلمة المرور غير صحيحة، محاولة إعادة تعيين...');
             }
         }
         
-        // ✅ تعيين المستخدم الحالي
+        // تعيين المستخدم الحالي
         currentUser = userProfile;
         
-        // ✅ حفظ في localStorage عشان الجلسة
+        // حفظ في localStorage عشان الجلسة
         localStorage.setItem('user_uid', userData.uid);
         localStorage.setItem('user_name', userData.name);
         localStorage.setItem('user_username', userData.username);
@@ -6984,7 +7041,7 @@ async function loadAdminData() {
         renderUsersTable();
         renderAdminPlans();
         
-        // ✅ عرض الاشتراكات المدفوعة فقط
+        // عرض الاشتراكات المدفوعة فقط
         await renderSubscriptionsListAdmin();
         
         const reportsTab = document.getElementById('adminReportsTab');
@@ -7213,11 +7270,11 @@ function closeEditPlanPopup() {
                 <div class="bg-white rounded-xl p-4 shadow flex justify-between items-center flex-wrap gap-3">
                     <div>
                         <p class="font-bold">${user?.name || 'مستخدم غير معروف'}</p>
-                        <p class="text-sm text-gray-500">📧 ${user?.email || '-'}</p>
-                        <p class="text-sm">📦 الباقة: <strong class="text-indigo-600">${sub.planName || sub.planId}</strong></p>
-                        <p class="text-sm">📊 الامتحانات المتبقية: <strong>${remaining}</strong> من ${sub.examsLimit}</p>
-                        <p class="text-sm">📅 تاريخ التجديد: ${expiryDate}</p>
-                        <p class="text-sm">🔄 تم التجديد: ${sub.renewedCount || 0} مرة</p>
+                        <p class="text-sm text-gray-500"><i class="fas fa-envelope"></i> ${user?.email || '-'}</p>
+                        <p class="text-sm"><i class="fas fa-box"></i> الباقة: <strong class="text-indigo-600">${sub.planName || sub.planId}</strong></p>
+                        <p class="text-sm"><i class="fas fa-chart-column"></i> الامتحانات المتبقية: <strong>${remaining}</strong> من ${sub.examsLimit}</p>
+                        <p class="text-sm"><i class="fas fa-calendar-days"></i> تاريخ التجديد: ${expiryDate}</p>
+                        <p class="text-sm"><i class="fas fa-rotate"></i> تم التجديد: ${sub.renewedCount || 0} مرة</p>
                     </div>
                     <button onclick="showSubscriptionDetails('${sub.userId}')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-indigo-700 transition">
                         تفاصيل
@@ -7253,17 +7310,17 @@ function closeEditPlanPopup() {
         document.getElementById('subDetailsContent').innerHTML = `
             <div class="text-right space-y-3">
                 <div class="bg-gray-50 p-3 rounded-lg">
-                    <p><strong>📦 الباقة:</strong> ${sub.planName || sub.planId}</p>
-                    <p><strong>📊 عدد الامتحانات المسموحة:</strong> ${sub.examsLimit} امتحان شهرياً</p>
-                    <p><strong>✅ الامتحانات المتبقية:</strong> ${remaining}</p>
+                    <p><strong><i class="fas fa-box"></i> الباقة:</strong> ${sub.planName || sub.planId}</p>
+                    <p><strong><i class="fas fa-chart-column"></i> عدد الامتحانات المسموحة:</strong> ${sub.examsLimit} امتحان شهرياً</p>
+                    <p><strong><i class="fas fa-circle-check"></i> الامتحانات المتبقية:</strong> ${remaining}</p>
                 </div>
                 <div class="bg-gray-50 p-3 rounded-lg">
-                    <p><strong>📅 تاريخ بدء الاشتراك:</strong> ${startDate}</p>
-                    <p><strong>📅 تاريخ انتهاء الاشتراك:</strong> ${expiryDate}</p>
-                    <p><strong>🔄 عدد مرات التجديد:</strong> ${sub.renewedCount || 0}</p>
+                    <p><strong><i class="fas fa-calendar-days"></i> تاريخ بدء الاشتراك:</strong> ${startDate}</p>
+                    <p><strong><i class="fas fa-calendar-days"></i> تاريخ انتهاء الاشتراك:</strong> ${expiryDate}</p>
+                    <p><strong><i class="fas fa-rotate"></i> عدد مرات التجديد:</strong> ${sub.renewedCount || 0}</p>
                 </div>
                 <div class="bg-gray-50 p-3 rounded-lg">
-                    <p><strong>💰 إجمالي المدفوع:</strong> ${(sub.renewedCount || 0) * (plans.find(p => p.id === sub.planId)?.price || 0)} ج</p>
+                    <p><strong><i class="fas fa-coins"></i> إجمالي المدفوع:</strong> ${(sub.renewedCount || 0) * (plans.find(p => p.id === sub.planId)?.price || 0)} ج</p>
                 </div>
             </div>
         `;
@@ -7419,33 +7476,33 @@ function showAdminTab(tab) {
     }
 
     // بناء رسالة منسقة وجميلة
-    let message = `📋 *طلب ترقية حساب - Imtihan*\n\n`;
+    let message = `*طلب ترقية حساب - Imtihan*\n\n`;
     message += `━━━━━━━━━━━━━━━━━━\n`;
     
     if (currentUser) {
-        message += `👤 *الاسم:* ${currentUser.name || 'غير محدد'}\n`;
-        message += `📧 *البريد:* ${currentUser.email || 'غير محدد'}\n`;
-        message += `📱 *الهاتف:* ${currentUser.phone || 'غير محدد'}\n`;
+        message += `*الاسم:* ${currentUser.name || 'غير محدد'}\n`;
+        message += `*البريد:* ${currentUser.email || 'غير محدد'}\n`;
+        message += `*الهاتف:* ${currentUser.phone || 'غير محدد'}\n`;
         message += `━━━━━━━━━━━━━━━━━━\n`;
     }
     
-    message += `📦 *الباقة المطلوبة:* ${plan.name}\n`;
-    message += `💰 *السعر:* ${plan.price} ج\n`;
-    message += `📊 *عدد الامتحانات:* ${plan.examsCount} امتحان شهرياً\n`;
+    message += `*الباقة المطلوبة:* ${plan.name}\n`;
+    message += `*السعر:* ${plan.price} ج\n`;
+    message += `*عدد الامتحانات:* ${plan.examsCount} امتحان شهرياً\n`;
     
     if (plan.features && plan.features.length > 0) {
         message += `━━━━━━━━━━━━━━━━━━\n`;
-        message += `✨ *المميزات:*\n`;
+        message += `*المميزات:*\n`;
         plan.features.forEach(f => {
-            message += `   ✅ ${f}\n`;
+            message += `   ${f}\n`;
         });
     }
     
     message += `━━━━━━━━━━━━━━━━━━\n`;
-    message += `📅 *تاريخ الطلب:* ${new Date().toLocaleDateString('ar-EG')}\n`;
-    message += `🕐 *الوقت:* ${new Date().toLocaleTimeString('ar-EG')}\n`;
+    message += `*تاريخ الطلب:* ${new Date().toLocaleDateString('ar-EG')}\n`;
+    message += `*الوقت:* ${new Date().toLocaleTimeString('ar-EG')}\n`;
     message += `━━━━━━━━━━━━━━━━━━\n`;
-    message += `🌟 *شكراً لاستخدامك Imtihan!*`;
+    message += `*شكراً لاستخدامك Imtihan!*`;
 
     // فتح واتساب مع الرسالة المنسقة
     const encodedMessage = encodeURIComponent(message);
@@ -7466,9 +7523,9 @@ async function checkAutoRenewal() {
         const now = new Date();
         const expiryDate = new Date(sub.expiryDate);
         
-        // ✅ إذا كان اليوم هو يوم التجديد أو تجاوزته
+        // إذا كان اليوم هو يوم التجديد أو تجاوزته
         if (now >= expiryDate && sub.planId === 'free') {
-            console.log('🔄 جاري التجديد التلقائي للباقة المجانية...');
+            console.log('جاري التجديد التلقائي للباقة المجانية...');
             
             // حساب تاريخ التجديد الجديد (شهر من الآن)
             const newExpiry = new Date(now);
@@ -7481,7 +7538,7 @@ async function checkAutoRenewal() {
                 expiryDate: newExpiry.toISOString(),
                 isActive: true,
                 renewedCount: (sub.renewedCount || 0) + 1,
-                examsUsed: 0  // ✅ إعادة تعيين العداد
+                examsUsed: 0  // إعادة تعيين العداد
             };
             
             await db.ref(`subscriptions/${currentUser.uid}`).set(updatedSub);
@@ -7498,11 +7555,11 @@ async function checkAutoRenewal() {
             refreshExamLimit();
             refreshAccountPage();
             
-            console.log('✅ تم التجديد حتى:', newExpiry.toLocaleDateString('ar-EG'));
+            console.log('تم التجديد حتى:', newExpiry.toLocaleDateString('ar-EG'));
         }
         
     } catch (error) {
-        console.error('❌ خطأ في التجديد التلقائي:', error);
+        console.error('خطأ في التجديد التلقائي:', error);
     }
 }
 
@@ -7542,7 +7599,7 @@ async function incrementUsedExams(userId) {
     let content = '';
     
     if (type === 'exams') {
-        title = '📋 إجمالي الامتحانات';
+        title = 'إجمالي الامتحانات';
         const userExams = currentUser ? exams.filter(e => e.creatorId === currentUser.uid) : [];
         if (userExams.length === 0) {
             content = '<p class="text-gray-500">لا توجد امتحانات</p>';
@@ -7552,7 +7609,7 @@ async function incrementUsedExams(userId) {
                     ${userExams.map(exam => `
                         <div class="border-b pb-2">
                             <p class="font-bold">${exam.title}</p>
-                            <p class="text-sm text-gray-500">📚 ${exam.className || 'بدون صف'} | ${exam.questions?.length || 0} سؤال</p>
+                            <p class="text-sm text-gray-500"><i class="fas fa-book"></i> ${exam.className || 'بدون صف'} | ${exam.questions?.length || 0} سؤال</p>
                             <p class="text-xs text-gray-400">تم الإنشاء: ${new Date(exam.createdAt).toLocaleDateString('ar-EG')}</p>
                         </div>
                     `).join('')}
@@ -7560,7 +7617,7 @@ async function incrementUsedExams(userId) {
             `;
         }
     } else if (type === 'active') {
-    title = '✅ الامتحانات النشطة';
+    title = 'الامتحانات النشطة';
     
     // عرض فقط الامتحانات النشطة التي أنشأها المستخدم الحالي
     let activeExams;
@@ -7578,7 +7635,7 @@ async function incrementUsedExams(userId) {
                 ${activeExams.map(exam => `
                     <div class="border-b pb-2">
                         <p class="font-bold">${exam.title}</p>
-                        <p class="text-sm text-gray-500">📚 ${exam.className || 'بدون صف'}</p>
+                        <p class="text-sm text-gray-500"><i class="fas fa-book"></i> ${exam.className || 'بدون صف'}</p>
                         <p class="text-xs text-gray-400">تم الإنشاء: ${new Date(exam.createdAt).toLocaleDateString('ar-EG')}</p>
                     </div>
                 `).join('')}
@@ -7587,7 +7644,7 @@ async function incrementUsedExams(userId) {
     }
 
     } else if (type === 'students') {
-        title = '👥 الطلاب والنتائج';
+        title = 'الطلاب والنتائج';
         
         // تجميع الفصول المتاحة من الامتحانات الخاصة بالمستخدم الحالي
         const userExams = currentUser ? exams.filter(e => e.creatorId === currentUser.uid) : [];
@@ -7610,7 +7667,7 @@ async function incrementUsedExams(userId) {
             content = `
                 <div class="text-right">
                     <div class="mb-4">
-                        <label class="block text-gray-700 font-semibold mb-2">📚 اختر الفصل الدراسي:</label>
+                        <label class="block text-gray-700 font-semibold mb-2"><i class="fas fa-book"></i> اختر الفصل الدراسي:</label>
                         <select id="selectClass" class="w-full p-2 border rounded-lg" onchange="loadExamsForClass()">
                             <option value="">-- اختر الفصل --</option>
                             ${allClasses.map(c => `<option value="${c}">${c}</option>`).join('')}
@@ -7618,7 +7675,7 @@ async function incrementUsedExams(userId) {
                     </div>
                     
                     <div id="examSelectDiv" class="mb-4" style="display:none;">
-                        <label class="block text-gray-700 font-semibold mb-2">📝 اختر الامتحان:</label>
+                        <label class="block text-gray-700 font-semibold mb-2"><i class="fas fa-file-pen"></i> اختر الامتحان:</label>
                         <select id="selectExam" class="w-full p-2 border rounded-lg" onchange="loadStudentsResults()">
                             <option value="">-- اختر الامتحان --</option>
                         </select>
@@ -7626,7 +7683,7 @@ async function incrementUsedExams(userId) {
                     
                     <div id="studentsResultsDiv" style="display:none;">
                         <div class="flex justify-between items-center mb-3">
-                            <h4 class="font-bold text-indigo-600">📊 نتائج الطلاب</h4>
+                            <h4 class="font-bold text-indigo-600"><i class="fas fa-chart-column"></i> نتائج الطلاب</h4>
                             <button onclick="printStudentsResults()" class="bg-green-600 text-white px-3 py-1 rounded text-sm hover:bg-green-700 transition">
                                 <i class="fas fa-print ml-1"></i> طباعة PDF
                             </button>
@@ -7680,7 +7737,7 @@ async function incrementUsedExams(userId) {
             const examResults = window.studentsData.results.filter(r => r.examId === selectedExamId);
             
             if (examResults.length === 0) {
-                studentsList.innerHTML = '<div class="text-center p-4 text-gray-500">📭 لا يوجد طلاب أدوا هذا الامتحان بعد</div>';
+                studentsList.innerHTML = '<div class="text-center p-4 text-gray-500"><i class="fas fa-inbox"></i> لا يوجد طلاب أدوا هذا الامتحان بعد</div>';
             } else {
                 // ترتيب النتائج من الأعلى إلى الأقل
                 const sortedResults = [...examResults].sort((a, b) => b.percentage - a.percentage);
@@ -7729,10 +7786,10 @@ async function incrementUsedExams(userId) {
             const printContent = `
                 <div style="direction: rtl; font-family: 'Cairo', sans-serif; padding: 20px;">
                     <div style="text-align: center; margin-bottom: 30px;">
-                        <h1 style="color: #4f46e5;">📊 نتائج الامتحان</h1>
+                        <h1 style="color: #4f46e5;">نتائج الامتحان</h1>
                         <h2>${exam.title}</h2>
-                        <p>📚 ${exam.className || 'بدون صف'}</p>
-                        <p>📅 التاريخ: ${new Date().toLocaleDateString('ar-EG')}</p>
+                        <p>${exam.className || 'بدون صف'}</p>
+                        <p>التاريخ: ${new Date().toLocaleDateString('ar-EG')}</p>
                     </div>
                     <table style="width: 100%; border-collapse: collapse;">
                         <thead>
@@ -7783,7 +7840,7 @@ async function incrementUsedExams(userId) {
                     ${printContent}
                     <div style="text-align: center; margin-top: 20px;">
                         <button onclick="window.print()" style="padding: 10px 20px; background: #4f46e5; color: white; border: none; border-radius: 8px; cursor: pointer;">
-                            🖨️ طباعة
+                            طباعة
                         </button>
                         <button onclick="window.close()" style="padding: 10px 20px; background: #666; color: white; border: none; border-radius: 8px; cursor: pointer; margin-right: 10px;">
                             إغلاق
@@ -7796,7 +7853,7 @@ async function incrementUsedExams(userId) {
         };
         
     } else if (type === 'completed') {
-        title = '📊 الامتحانات المكتملة';
+        title = 'الامتحانات المكتملة';
         const myResults = currentUser ? results.filter(r => {
             const exam = exams.find(e => e.id === r.examId);
             return exam && exam.creatorId === currentUser.uid;
@@ -7832,14 +7889,14 @@ async function incrementUsedExams(userId) {
     const __VIOL_AR = { left_page:'خرج من صفحة الامتحان', lost_focus:'فقد التركيز على الصفحة', screenshot:'محاولة لقطة شاشة', copy_paste:'نسخ / لصق', copy:'نسخ', paste:'لصق', back:'رجوع للخلف', exit_fullscreen:'خرج من ملء الشاشة', print:'محاولة طباعة' };
     function submitStatusBadge(r) {
         const n = (r.violations || []).length;
-        if (r.submitType === 'violations' || r.autoSubmitted) return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#fee2e2;color:#b91c1c">🚨 اتسلّم تلقائي بسبب الغش (${n} مخالفات)</span>`;
-        if (r.submitType === 'timeout') return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#e0e7ff;color:#3730a3">⏱️ اتسلّم لما الوقت خلص${n ? ' (' + n + ' مخالفات)' : ''}</span>`;
-        if (n > 0) return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#fef3c7;color:#b45309">⚠️ سلّم بنفسه بعد ${n} مخالفة</span>`;
-        return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#dcfce7;color:#166534">✅ سلّم بنفسه بدون مخالفات</span>`;
+        if (r.submitType === 'violations' || r.autoSubmitted) return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#fee2e2;color:#b91c1c"><i class="fas fa-bell"></i> اتسلّم تلقائي بسبب الغش (${n} مخالفات)</span>`;
+        if (r.submitType === 'timeout') return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#e0e7ff;color:#3730a3"><i class="fas fa-stopwatch"></i> اتسلّم لما الوقت خلص${n ? ' (' + n + ' مخالفات)' : ''}</span>`;
+        if (n > 0) return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#fef3c7;color:#b45309"><i class="fas fa-triangle-exclamation"></i> سلّم بنفسه بعد ${n} مخالفة</span>`;
+        return `<span class="text-xs font-bold px-2 py-1 rounded-full" style="background:#dcfce7;color:#166534"><i class="fas fa-circle-check"></i> سلّم بنفسه بدون مخالفات</span>`;
     }
     function violationsLogHtml(r) {
         const v = r.violations || [];
-        if (!v.length) return '<p class="text-green-600">✅ مفيش أي مخالفة اتسجلت</p>';
+        if (!v.length) return '<p class="text-green-600"><i class="fas fa-circle-check"></i> مفيش أي مخالفة اتسجلت</p>';
         return '<ol class="list-decimal pr-5 space-y-1">' + v.map(x => `<li>${__VIOL_AR[x.reason] || x.reason} <span class="text-xs text-gray-400">(${new Date(x.at).toLocaleTimeString('ar-EG')})</span></li>`).join('') + '</ol>';
     }
     function showStudentDetails(studentName, examId) {
@@ -7853,13 +7910,13 @@ async function incrementUsedExams(userId) {
     if (result.answers) {
         const wrongAnswers = result.answers.filter(a => !a.isCorrect);
         if (wrongAnswers.length === 0) {
-            wrongAnswersHtml = '<p class="text-green-600">✅ جميع الإجابات صحيحة! أحسنت</p>';
+            wrongAnswersHtml = '<p class="text-green-600"><i class="fas fa-circle-check"></i> جميع الإجابات صحيحة! أحسنت</p>';
         } else {
             wrongAnswersHtml = wrongAnswers.map(a => `
                 <div class="border-b pb-2 mb-2">
                     <p class="font-semibold">${a.question}</p>
-                    <p class="text-red-600">❌ إجابتك: ${a.userAnswer || 'لم يجب'}</p>
-                    <p class="text-green-600">✓ الإجابة الصحيحة: ${a.correctAnswer}</p>
+                    <p class="text-red-600"><i class="fas fa-circle-xmark"></i> إجابتك: ${a.userAnswer || 'لم يجب'}</p>
+                    <p class="text-green-600"><i class="fas fa-check"></i> الإجابة الصحيحة: ${a.correctAnswer}</p>
                 </div>
             `).join('');
         }
@@ -7868,27 +7925,27 @@ async function incrementUsedExams(userId) {
     document.getElementById('detailsContent').innerHTML = `
         <div class="text-right">
             <div class="bg-gray-50 p-3 rounded-lg mb-4">
-                <p><strong>📝 الامتحان:</strong> ${result.examTitle}</p>
-                <p><strong>📚 الصف:</strong> ${result.examClass || 'غير محدد'}</p>
-                <p><strong>📅 التاريخ:</strong> ${new Date(result.date).toLocaleDateString('ar-EG')}</p>
+                <p><strong><i class="fas fa-file-pen"></i> الامتحان:</strong> ${result.examTitle}</p>
+                <p><strong><i class="fas fa-book"></i> الصف:</strong> ${result.examClass || 'غير محدد'}</p>
+                <p><strong><i class="fas fa-calendar-days"></i> التاريخ:</strong> ${new Date(result.date).toLocaleDateString('ar-EG')}</p>
             </div>
             <div class="bg-gray-50 p-3 rounded-lg mb-4">
-                <p><strong>🎯 الدرجة:</strong> ${result.score}/${result.totalScore}</p>
-                <p><strong>📊 النسبة:</strong> ${result.percentage.toFixed(1)}%</p>
-                <p><strong>⭐ التقدير:</strong> <span class="${result.passed ? 'text-green-600' : 'text-red-600'} font-bold">${result.grade}</span></p>
+                <p><strong><i class="fas fa-bullseye"></i> الدرجة:</strong> ${result.score}/${result.totalScore}</p>
+                <p><strong><i class="fas fa-chart-column"></i> النسبة:</strong> ${result.percentage.toFixed(1)}%</p>
+                <p><strong><i class="fas fa-star"></i> التقدير:</strong> <span class="${result.passed ? 'text-green-600' : 'text-red-600'} font-bold">${result.grade}</span></p>
             </div>
             <div class="bg-gray-50 p-3 rounded-lg mb-4">
-                <p class="font-bold mb-2">🛡️ حالة التسليم: ${submitStatusBadge(result)}</p>
+                <p class="font-bold mb-2"><i class="fas fa-shield-halved"></i> حالة التسليم: ${submitStatusBadge(result)}</p>
                 ${violationsLogHtml(result)}
             </div>
             <div class="bg-gray-50 p-3 rounded-lg">
-                <p class="font-bold mb-2">❌ الأخطاء:</p>
+                <p class="font-bold mb-2"><i class="fas fa-circle-xmark"></i> الأخطاء:</p>
                 ${wrongAnswersHtml}
             </div>
         </div>
     `;
     
-    // ✅ إظهار النافذة مع أولوية عرض عالية (z-index)
+    // إظهار النافذة مع أولوية عرض عالية (z-index)
     const popup = document.getElementById('studentDetailsPopup');
     popup.style.zIndex = '9999';
     popup.classList.add('show');
@@ -7966,19 +8023,25 @@ async function loadResults() {
         }
     }
     
+function cleanPlan(p) {
+    if (p.name) p.name = stripEmoji(p.name);
+    if (Array.isArray(p.features)) p.features = p.features.map(stripEmoji);
+}
+
    async function loadPlans() {
     try {
         const s = await db.ref('plans').once('value');
         if (s.val()) {
             plans = Object.values(s.val());
-            console.log('✅ تم تحميل الباقات من قاعدة البيانات:', plans.length);
+            console.log('تم تحميل الباقات من قاعدة البيانات:', plans.length);
         } else {
-            console.log('⚠️ لا توجد باقات في قاعدة البيانات، جاري إنشاء الباقات الافتراضية...');
+            console.log('لا توجد باقات في قاعدة البيانات، جاري إنشاء الباقات الافتراضية...');
             plans = defaultPlans;
             for (let p of plans) {
                 await db.ref(`plans/${p.id}`).set(p);
             }
         }
+        plans.forEach(cleanPlan);
         refreshPlansPage();
         refreshExamLimit();
     } catch (error) {
@@ -8019,13 +8082,13 @@ async function loadAllData() {
         if (currentUser) {
             await loadQuestions();
             
-            // ✅ التحقق من التجديد التلقائي للمجاني
+            // التحقق من التجديد التلقائي للمجاني
             await checkAutoRenewal();
             
-            // ✅ تحديث حد الامتحانات
+            // تحديث حد الامتحانات
             await refreshExamLimit();
             
-            // ✅ تحديث صفحة الحساب
+            // تحديث صفحة الحساب
             await updateAccountPageSubscription(currentUser.uid);
         }
         
@@ -8137,11 +8200,11 @@ function showAlreadyTakenScreen(examTitle) {
             <div class="w-24 h-24 mx-auto bg-amber-500 rounded-full flex items-center justify-center mb-6 animate-bounce">
                 <i class="fas fa-exclamation-triangle text-white text-5xl"></i>
             </div>
-            <h2 class="text-3xl font-bold text-white mb-4">⛔ لقد تم إنهاء الاختبار من قبل</h2>
+            <h2 class="text-3xl font-bold text-white mb-4"><i class="fas fa-ban"></i> لقد تم إنهاء الاختبار من قبل</h2>
             <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 mb-6">
-                <p class="text-white text-lg mb-2">📝 ${examTitle}</p>
+                <p class="text-white text-lg mb-2"><i class="fas fa-file-pen"></i> ${examTitle}</p>
                 <p class="text-amber-200 text-md mb-2">لا يمكنك دخول هذا الامتحان مرة أخرى من هذا المتصفح</p>
-                <p class="text-white/70 text-sm mt-4">⚠️ يرجى انتظار إجابتك لدى المعلم</p>
+                <p class="text-white/70 text-sm mt-4"><i class="fas fa-triangle-exclamation"></i> يرجى انتظار إجابتك لدى المعلم</p>
             </div>
             <div class="text-white/80 text-sm">
                 <i class="fas fa-envelope ml-1"></i> يمكنك التواصل مع المعلم لمتابعة نتيجتك
@@ -8190,7 +8253,7 @@ function showAlreadyTakenScreen(examTitle) {
         if (matches.length) {
             resDiv.innerHTML = matches.map(ex => `
                 <div class="search-result-item" onclick="searchGoToExam('${ex.id}')">
-                    📚 ${ex.title} <span class="text-xs text-gray-500">(${ex.className || 'بدون صف'})</span>
+                    <i class="fas fa-book"></i> ${ex.title} <span class="text-xs text-gray-500">(${ex.className || 'بدون صف'})</span>
                 </div>
             `).join('');
             resDiv.classList.add('show');
@@ -8228,19 +8291,19 @@ auth.onAuthStateChanged(async (user) => {
         const snap = await db.ref(`users/${user.uid}`).once('value');
         const userData = snap.val() || {};
         
-        // ✅ دمج بيانات Firebase Auth مع قاعدة البيانات
+        // دمج بيانات Firebase Auth مع قاعدة البيانات
         currentUser = {
             uid: user.uid,
             name: userData.name || user.displayName || '',
             email: userData.email || user.email || '',
-            photoURL: userData.photoURL || user.photoURL || null,  // ✅ الصورة من Google
+            photoURL: userData.photoURL || user.photoURL || null,  // الصورة من Google
             phone: userData.phone || user.phoneNumber || '',
             plan: userData.plan || 'free',
             username: userData.username || '',
             createdAt: userData.createdAt || new Date().toISOString()
         };
         
-        // ✅ حفظ في localStorage
+        // حفظ في localStorage
         localStorage.setItem('user_uid', currentUser.uid);
         localStorage.setItem('user_name', currentUser.name);
         localStorage.setItem('user_email', currentUser.email);
@@ -8272,7 +8335,7 @@ async function loadExamsAndCheckLink() {
         const allExams = s.val() ? Object.values(s.val()) : [];
         exams = allExams;
         
-        console.log('✅ تم تحميل ' + exams.length + ' امتحان');
+        console.log('تم تحميل ' + exams.length + ' امتحان');
         
         // بعد تحميل الامتحانات، تحقق من وجود رابط
         if (!examLinkChecked) {
@@ -8281,7 +8344,7 @@ async function loadExamsAndCheckLink() {
         }
         
     } catch (error) {
-        console.error('❌ خطأ في تحميل الامتحانات:', error);
+        console.error('خطأ في تحميل الامتحانات:', error);
         exams = [];
     }
 }
@@ -8293,19 +8356,19 @@ function checkExamLink() {
     const examId = urlParams.get('exam');
     
     if (!examId) {
-        console.log('📭 لا يوجد رابط امتحان في URL');
+        console.log('لا يوجد رابط امتحان في URL');
         return;
     }
     
-    console.log('🔍 جاري البحث عن الامتحان: ' + examId);
+    console.log('جاري البحث عن الامتحان: ' + examId);
     
     // البحث عن الامتحان في المصفوفة
     const exam = exams.find(e => e.id === examId);
     
     if (exam) {
-        console.log('✅ تم العثور على الامتحان: ' + exam.title);
+        console.log('تم العثور على الامتحان: ' + exam.title);
         
-        // ✅ إخفاء كل محتوى الموقع عدا الامتحان
+        // إخفاء كل محتوى الموقع عدا الامتحان
         const container = document.querySelector('.container');
         const nav = document.querySelector('nav');
         const sidebar = document.getElementById('sidebar');
@@ -8316,16 +8379,16 @@ function checkExamLink() {
         if (sidebar) sidebar.style.display = 'none';
         if (footer) footer.style.display = 'none';
         
-        // ✅ عرض الامتحان مباشرة
+        // عرض الامتحان مباشرة
         setTimeout(() => {
             showStudentExam(exam);
         }, 300);
         
-        // ✅ إزالة الـ exam من الرابط لتجنب إعادة التحميل
+        // إزالة الـ exam من الرابط لتجنب إعادة التحميل
         window.history.replaceState({}, document.title, window.location.pathname);
         
     } else {
-        console.log('❌ الامتحان غير موجود أو تم حذفه');
+        console.log('الامتحان غير موجود أو تم حذفه');
         // عرض رسالة للمستخدم
         setTimeout(() => {
             showToast('❌ الامتحان غير موجود أو تم حذفه');
@@ -8490,7 +8553,7 @@ function showSubmissionMessage(message, isSuccess = true) {
     container.innerHTML = `
         <div class="text-center p-8">
             <i class="fas ${isSuccess ? 'fa-check-circle text-green-500' : 'fa-times-circle text-red-500'} text-6xl mb-4"></i>
-            <h2 class="text-2xl font-bold mb-4">${isSuccess ? '✅ تم الإرسال بنجاح' : '❌ حدث خطأ'}</h2>
+            <h2 class="text-2xl font-bold mb-4">${isSuccess ? '<i class="fas fa-circle-check"></i> تم الإرسال بنجاح' : '<i class="fas fa-circle-xmark"></i> حدث خطأ'}</h2>
             <p class="text-gray-600 mb-6">${message}</p>
             <button onclick="closeStudentExam()" class="bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700 transition">
                 إغلاق
@@ -8662,7 +8725,7 @@ async function savePlanEdit() {
     
 
 // ============================================================
-//  🛡️ كود حماية الموقع - نسخة متوافقة مع Firebase
+//  كود حماية الموقع - نسخة متوافقة مع Firebase
 // ============================================================
 
 (function() {
@@ -8748,7 +8811,7 @@ async function savePlanEdit() {
         return currentUser && currentUser.uid;
     }
     
-    // ✅ السماح لـ Firebase بالعمل بشكل طبيعي
+    // السماح لـ Firebase بالعمل بشكل طبيعي
     // لا نمنع eval و Function لأن Firebase يحتاجهم
     
     // ============================================================
@@ -8871,7 +8934,7 @@ async function savePlanEdit() {
     // إذا كان المستخدم مديراً، نسمح ببعض الأشياء
     // يمكنك تفعيل هذا عند الحاجة
     
-    console.log('🛡️ تم تفعيل الحماية بنجاح (متوافقة مع Firebase)');
+    console.log('تم تفعيل الحماية بنجاح (متوافقة مع Firebase)');
     
 })();
 
@@ -8890,7 +8953,7 @@ function essayFieldHtml(idx) {
             <button type="button" class="mic-set" onclick="toggleMicMenu(${idx})" aria-label="إعدادات المايك"><i class="fas fa-gear"></i></button>
             <div class="mic-menu" id="micmenu_${idx}">
                 <b>لغة الكتابة بالصوت</b>
-                ${[['ar-EG','العربية (مصر)'],['ar-SA','العربية (الفصحى)'],['en-US','English (US)'],['en-GB','English (UK)'],['ar-EG|en','🌐 اتكلم عربي ← يكتب إنجليزي (ترجمة)']].map(([c,n]) =>
+                ${[['ar-EG','العربية (مصر)'],['ar-SA','العربية (الفصحى)'],['en-US','English (US)'],['en-GB','English (UK)'],['ar-EG|en','اتكلم عربي يكتب إنجليزي (ترجمة)']].map(([c,n]) =>
                     `<label><input type="radio" name="miclang_${idx}" value="${c}" ${c===window.__micLang?'checked':''} onchange="setMicLang('${c}',${idx})"> ${n}</label>`).join('')}
             </div>
         </div>
@@ -9019,7 +9082,7 @@ function toggleMic(idx) {
 
         const lock = document.createElement('div');
         lock.id = 'examLock';
-        lock.innerHTML = '<div class="lock-box"><div style="font-size:46px">⚠️</div><h2 id="lockT"></h2><p id="lockP"></p><button type="button" id="lockB">الرجوع للامتحان</button></div>';
+        lock.innerHTML = '<div class="lock-box"><div style="font-size:46px"><i class="fas fa-triangle-exclamation"></i></div><h2 id="lockT"></h2><p id="lockP"></p><button type="button" id="lockB">الرجوع للامتحان</button></div>';
         document.body.appendChild(lock); G.lock = lock;
         const cover = (v) => { lock.classList.toggle('show', v); const c = document.getElementById('studentExamContent'); if (c) c.style.visibility = v ? 'hidden' : ''; };
         lock.querySelector('#lockB').onclick = () => {
@@ -9351,12 +9414,12 @@ function renderJsonPreview() {
                 <div class="font-semibold mb-1">${i + 1}. ${__escH(r.q.text)}</div>
                 ${r.q.type === 'essay'
                     ? `<div class="text-sm text-green-700">الإجابة النموذجية: ${__escH(r.q.correct)}</div>`
-                    : r.q.options.map(o => `<div class="text-sm ${o === r.q.correct ? 'text-green-700 font-bold' : 'text-gray-600'}">${o === r.q.correct ? '✔' : '○'} ${__escH(o)}</div>`).join('')}
+                    : r.q.options.map(o => `<div class="text-sm ${o === r.q.correct ? 'text-green-700 font-bold' : 'text-gray-600'}">${o === r.q.correct ? '<i class="fas fa-check"></i>' : '<i class="far fa-circle"></i>'} ${__escH(o)}</div>`).join('')}
             </div>` : `
             <div class="bg-red-50 rounded-lg p-3 border border-red-200 text-sm text-red-700">${i + 1}. ${__escH(r.text).slice(0, 80) || '(بدون نص)'} - ${r.error}</div>`).join('')}
         </div>
         <div class="flex gap-2">
-            <button type="button" onclick="applyJsonImport()" ${good ? '' : 'disabled'} class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition disabled:opacity-50">✅ إضافة ${good} سؤال للامتحان</button>
+            <button type="button" onclick="applyJsonImport()" ${good ? '' : 'disabled'} class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition disabled:opacity-50"><i class="fas fa-circle-check"></i> إضافة ${good} سؤال للامتحان</button>
             <button type="button" onclick="cancelJsonImport()" class="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition">إلغاء</button>
         </div>`;
     box.classList.remove('hidden');
@@ -9484,7 +9547,7 @@ function editExam(id) {
         const form = document.getElementById('examForm');
         let b = document.getElementById('editBanner');
         if (!b) { b = document.createElement('div'); b.id = 'editBanner'; b.className = 'bg-amber-50 border-2 border-amber-300 rounded-xl p-3 mb-4 flex justify-between items-center gap-2'; form.prepend(b); }
-        b.innerHTML = `<strong class="text-amber-800">✏️ بتعدّل: ${__escH(exam.title)}</strong><button type="button" onclick="cancelEditExam()" class="bg-white border px-3 py-1 rounded-lg text-sm">إلغاء التعديل</button>`;
+        b.innerHTML = `<strong class="text-amber-800"><i class="fas fa-pen"></i> بتعدّل: ${__escH(exam.title)}</strong><button type="button" onclick="cancelEditExam()" class="bg-white border px-3 py-1 rounded-lg text-sm">إلغاء التعديل</button>`;
         const btn = form.querySelector('button[type="submit"]');
         if (btn) { btn.dataset.orig = btn.dataset.orig || btn.innerHTML; btn.innerHTML = 'حفظ التعديلات'; btn.disabled = false; btn.style.opacity = 1; btn.style.pointerEvents = 'auto'; }
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -9595,6 +9658,139 @@ function hideBusy() { document.getElementById('busyOverlay')?.remove(); }
         catch (e) { console.error(e); showToast('حصلت مشكلة في الإرسال، اتأكد من النت وحاول تاني'); }
         finally { hideBusy(); }
     };
+})();
+</script>
+<script>
+// ================= APIs: ربط المشاريع التانية =================
+const API_SNIPPET = "(function () {\n  var FEED = '__FEED__';\n  var EVERY = 30000, busy = false, links = {};\n  var norm = function (t) { return String(t || '').replace(/\\s+/g, ' ').trim(); };\n  var esc = function (t) { return String(t).replace(/[&<>\"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]; }); };\n\n  function toRecord(sourceId, x, exam) {\n    var total = Number(x.totalScore) || 0;\n    return {\n      id: Date.now() + Math.floor(Math.random() * 1000), examId: exam.id, sourceId: sourceId,\n      title: String(x.examTitle || ''), className: String(x.className || ''), totalScore: total,\n      students: Object.keys(x.students || {}).map(function (k) {\n        var s = x.students[k];\n        return { name: String(s.name || '—'), number: String(s.studentNumber || ''), score: Number(s.score) || 0, outOf: Number(s.outOf) || total,\n          percentage: Number(s.percentage) || 0, grade: String(s.grade || ''), passed: !!s.passed, date: String(s.date || ''),\n          exitCount: Number(s.exitCount) || 0, cheat: !!s.autoSubmittedForCheating };\n      }).sort(function (a, b) { return b.score - a.score; })\n    };\n  }\n\n  // الامتحان المطابق: نفس الاسم، ولو متكرر يتفرق بالفصل\n  function findExam(x) {\n    var same = (appData.exams || []).filter(function (e) { return norm(e.title) === norm(x.examTitle); });\n    if (same.length < 2) return same[0];\n    return same.filter(function (e) {\n      var c = (appData.classes || []).find(function (k) { return k.id === e.classId; });\n      return c && norm(c.name) === norm(x.className);\n    })[0];\n  }\n\n  async function sync() {\n    if (busy || !currentUser || !currentUser.isAdmin || !(appData.exams || []).length) return;\n    busy = true;\n    try {\n      var res = await fetch(FEED, { cache: 'no-store' });\n      if (!res.ok) throw new Error('HTTP ' + res.status);\n      var feed = await res.json();\n      if (!feed) return;\n      var saved = (await database.ref('appData/importedResults').once('value')).val();\n      var list = Object.values(saved || {}).filter(Boolean);\n      var changed = false, unmatched = [];\n      // امتحان واحد بس لكل امتحان عندك: الربط اليدوي، وبعده الربط القديم، وبعده الاسم، ولو اتساووا الأحدث\n      var picks = {};\n      Object.keys(feed.exams || {}).forEach(function (sourceId) {\n        var x = feed.exams[sourceId];\n        if (!x.students) return;\n        var byId = function (id) { return appData.exams.find(function (e) { return String(e.id) === String(id); }); };\n        var old = list.find(function (r) { return r.sourceId === sourceId; });\n        var exam = links[sourceId] && byId(links[sourceId]), rank = 3;\n        if (!exam) { exam = old && byId(old.examId); rank = 2; }\n        if (!exam) { exam = findExam(x); rank = 1; }\n        if (!exam) { unmatched.push({ sourceId: sourceId, title: x.examTitle }); return; }\n        var last = Object.keys(x.students).map(function (k) { return String(x.students[k].date || ''); }).sort().pop();\n        var p = picks[exam.id];\n        if (!p || rank > p.rank || (rank === p.rank && last > p.last)) picks[exam.id] = { sourceId: sourceId, x: x, exam: exam, rank: rank, last: last };\n      });\n      Object.keys(picks).forEach(function (key) {\n        var p = picks[key], rec = toRecord(p.sourceId, p.x, p.exam);\n        var i = list.findIndex(function (r) { return r.examId === p.exam.id; });\n        if (i > -1) rec.id = list[i].id;\n        if (i > -1 && list[i].sourceId === p.sourceId && JSON.stringify(list[i].students) === JSON.stringify(rec.students)) return;\n        if (i > -1) list[i] = rec; else list.push(rec);\n        changed = true;\n      });\n      if (changed) await database.ref('appData/importedResults').set(list);\n      appData.importedResults = list;\n      if (changed) {\n        if (window.renderAdminExamsList) window.renderAdminExamsList();\n        showToast('وصلت نتائج جديدة', 'success');\n      }\n      showUnmatched(unmatched);\n    } catch (e) {\n      console.error('API sync:', e);\n    } finally {\n      busy = false;\n    }\n  }\n\n  // امتحانات اسمها مختلف: المدرس يربطها مرة واحدة\n  function showUnmatched(items) {\n    var box = document.getElementById('apiUnmatched');\n    var host = document.getElementById('adminExamsList');\n    if (!host || !items.length) { if (box) box.remove(); return; }\n    if (box && box.contains(document.activeElement)) return;\n    if (!box) { box = document.createElement('div'); box.id = 'apiUnmatched'; host.parentNode.insertBefore(box, host); }\n    var options = appData.exams.map(function (e) { return '<option value=\"' + esc(e.id) + '\">' + esc(e.title) + '<\/option>'; }).join('');\n    box.innerHTML = items.map(function (u) {\n      return '<div style=\"border:1px dashed #f59e0b;border-radius:12px;padding:10px;margin-bottom:8px\">نتائج «' + esc(u.title) + '» مالهاش امتحان بنفس الاسم. ' +\n        '<select data-source=\"' + esc(u.sourceId) + '\" style=\"margin-top:6px;width:100%;padding:8px;border-radius:8px\"><option value=\"\">اربطها بامتحان...<\/option>' + options + '<\/select><\/div>';\n    }).join('');\n    box.querySelectorAll('select').forEach(function (sel) {\n      sel.onchange = function () {\n        if (!sel.value) return;\n        links[sel.dataset.source] = sel.value;\n        sel.blur();\n        sync();\n      };\n    });\n  }\n\n  setInterval(sync, EVERY);\n  setTimeout(sync, 4000);\n  window.imtihanSync = sync;\n  document.addEventListener('visibilitychange', function () { if (!document.hidden) sync(); });\n})();\n";
+let __apiCode = '';
+const __apiEsc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function apiSnippet(token) {
+    const url = db.ref('apiFeeds/' + token).toString() + '.json';
+    return '<script>\n// Imtihan API\n' + API_SNIPPET.replace('__FEED__', () => url) + '<\/script>';
+}
+function apiToken() {
+    return Array.from(crypto.getRandomValues(new Uint8Array(24)), b => b.toString(16).padStart(2, '0')).join('');
+}
+function apiStudent(r, total) {
+    return {
+        name: r.studentName || '', studentNumber: r.studentNumber || '', score: r.score || 0, outOf: r.totalScore ?? total,
+        percentage: Math.round((r.percentage || 0) * 10) / 10, grade: r.grade || '', passed: !!r.passed, date: r.date || '',
+        exitCount: (r.violations || []).length, submitType: r.submitType || 'manual', autoSubmittedForCheating: !!r.autoSubmitted
+    };
+}
+function apiExamMeta(exam) {
+    return {
+        examTitle: exam.title || '', className: exam.className || '', teacherName: exam.teacherName || '',
+        totalScore: exam.totalScore || (exam.questions || []).reduce((a, q) => a + (q.score || 1), 0), passScore: exam.passScore || 50
+    };
+}
+async function getMyApis() {
+    const snap = await db.ref(`apiKeys/${currentUser.uid}`).once('value');
+    return Object.entries(snap.val() || {}).map(([token, v]) => Object.assign({ token }, v));
+}
+// مزامنة كاملة: كل امتحانات المدرس ونتائجها
+async function syncApis(apis) {
+    if (!currentUser) return;
+    apis = apis || await getMyApis();
+    if (!apis.length) return;
+    const [e, r] = await Promise.all([db.ref('exams').once('value'), db.ref('results').once('value')]);
+    const feed = {};
+    Object.values(e.val() || {}).filter(x => x.creatorId === currentUser.uid).forEach(x => { feed[x.id] = Object.assign(apiExamMeta(x), { students: {} }); });
+    Object.values(r.val() || {}).forEach(x => { if (feed[x.examId]) feed[x.examId].students[x.id] = apiStudent(x, feed[x.examId].totalScore); });
+    await Promise.all(apis.map(a => db.ref(`apiFeeds/${a.token}`).set({ project: a.name, updatedAt: new Date().toISOString(), exams: feed })));
+}
+// بيتنفذ من جهاز الطالب أول ما يسلّم. أي خطأ هنا ميأثرش على التسليم
+async function pushResultToApis(result, exam) {
+    try {
+        const snap = await db.ref(`apiKeys/${exam.creatorId}`).once('value');
+        const meta = apiExamMeta(exam);
+        await Promise.all(Object.keys(snap.val() || {}).map(token => {
+            const ref = db.ref(`apiFeeds/${token}/exams/${exam.id}`);
+            return ref.update(meta).then(() => ref.child(`students/${result.id}`).set(apiStudent(result, meta.totalScore)));
+        }));
+    } catch (e) { console.error('API push:', e); }
+}
+function apiError(e) {
+    console.error(e);
+    showToast(/permission/i.test(String(e && (e.code || e.message))) ? '❌ قاعدة البيانات رافضة. ضيف apiKeys و apiFeeds في Firebase Rules' : '❌ حصلت مشكلة، اتأكد من النت وحاول تاني');
+}
+async function refreshApis() {
+    const box = document.getElementById('apisList');
+    const card = t => `<div class="text-center p-6 bg-white rounded-xl shadow">${t}</div>`;
+    if (!currentUser) { box.innerHTML = card('<i class="fas fa-lock"></i> الرجاء تسجيل الدخول أولاً'); return; }
+    box.innerHTML = card('<i class="fas fa-spinner fa-spin"></i> جاري التحميل...');
+    try {
+        const apis = await getMyApis();
+        box.innerHTML = apis.length ? apis.map(a => `
+            <div class="exam-card flex justify-between items-center flex-wrap gap-3">
+                <div><h3 class="font-bold">${__apiEsc(a.name)}</h3><p class="text-sm text-gray-500">اتعمل في ${new Date(a.createdAt).toLocaleDateString('ar-EG')}</p></div>
+                <div class="flex gap-2">
+                    <button type="button" data-code="${__apiEsc(a.token)}" class="bg-indigo-600 text-white px-3 py-2 rounded-lg text-sm"><i class="fas fa-code ml-1"></i> الكود</button>
+                    <button type="button" data-del="${__apiEsc(a.token)}" class="bg-red-500 text-white px-3 py-2 rounded-lg text-sm"><i class="fas fa-trash ml-1"></i> حذف</button>
+                </div>
+            </div>`).join('') : card('لسه مفيش APIs. دوس Create API');
+        box.querySelectorAll('[data-code]').forEach(b => b.onclick = () => {
+            const a = apis.find(x => x.token === b.dataset.code);
+            navigateTo('newApi'); showApiCode(a.name, a.token);
+        });
+        box.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+            if (!confirm('تحذف الـ API ده؟ المشروع التاني مش هيستقبل نتائج تاني.')) return;
+            try {
+                await db.ref(`apiFeeds/${b.dataset.del}`).remove();
+                await db.ref(`apiKeys/${currentUser.uid}/${b.dataset.del}`).remove();
+                showToast('✅ تم حذف الـ API');
+                refreshApis();
+            } catch (e) { apiError(e); }
+        });
+        await syncApis(apis);
+    } catch (e) { box.innerHTML = card('تعذّر تحميل الـ APIs'); apiError(e); }
+}
+function openNewApi() {
+    if (!currentUser) { showToast('❌ الرجاء تسجيل الدخول أولاً'); navigateTo('account'); return; }
+    navigateTo('newApi');
+}
+function resetNewApi() {
+    document.getElementById('apiProjectName').value = '';
+    document.getElementById('apiStepName').classList.remove('hidden');
+    document.getElementById('apiStepCode').classList.add('hidden');
+}
+function showApiCode(name, token) {
+    __apiCode = apiSnippet(token);
+    document.getElementById('apiCodeName').textContent = name;
+    document.getElementById('apiCode').textContent = __apiCode;
+    document.getElementById('apiStepName').classList.add('hidden');
+    document.getElementById('apiStepCode').classList.remove('hidden');
+}
+async function createApi() {
+    if (!currentUser) return openNewApi();
+    const name = document.getElementById('apiProjectName').value.trim();
+    if (!name) { showToast('❌ اكتب اسم المشروع'); return; }
+    const btn = document.getElementById('apiNextBtn');
+    btn.disabled = true;
+    const token = apiToken();
+    try {
+        await syncApis([{ token, name }]);
+        await db.ref(`apiKeys/${currentUser.uid}/${token}`).set({ name, createdAt: new Date().toISOString() });
+        showApiCode(name, token);
+    } catch (e) { apiError(e); }
+    finally { btn.disabled = false; }
+}
+function copyApiCode() {
+    navigator.clipboard.writeText(__apiCode).then(() => showToast('✅ تم نسخ الكود'), () => showToast('❌ النسخ مشتغلش، حدد الكود وانسخه'));
+}
+// أي تعديل أو حذف امتحان، أو فتح الموقع، يحدّث الـ APIs
+(function () {
+    ['createNewExam', 'confirmDelete', 'loadAllData'].forEach(name => {
+        const base = window[name];
+        if (typeof base !== 'function') return;
+        window[name] = async function () {
+            const out = await base.apply(this, arguments);
+            syncApis().catch(e => console.error('API sync:', e));
+            return out;
+        };
+    });
 })();
 </script>
 </body>
